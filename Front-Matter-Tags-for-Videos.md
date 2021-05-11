@@ -1,4 +1,4 @@
-The document to include videos on the Dev Center is **_only_ front matter**. Many of the keys are shared with guides and blogs, with the addition of the `youtube_id` key. [Example](https://github.com/vmware-tanzu/tanzu-dev-portal/main/content/videos/kubeapps-gs.md).
+The document to include videos on the Dev Center is **_only_ front matter**. Many of the keys are shared with guides and blogs, with the addition of the `youtube_id` key. [Example](https://github.com/vmware-tanzu/tanzu-dev-portal/blob/main/content/videos/kubeapps-gs.md).
 
 |Tag|Description|
 |---|---|

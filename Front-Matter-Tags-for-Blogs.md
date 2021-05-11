@@ -1,4 +1,4 @@
-Much like guides, blogs contain a collection of front matter, some shared with guides and some specific to blogs. [Example](https://raw.githubusercontent.com/vmware-tanzu/tanzu-dev-portal/main/content/blog/the-hate-for-yaml.md).
+Much like guides, blogs contain a collection of front matter, some shared with guides and some specific to blogs. [Example](https://github.com/vmware-tanzu/tanzu-dev-portal/blob/main/content/blog/the-hate-for-yaml.md).
 
 |Tag|Description|
 |---|---|

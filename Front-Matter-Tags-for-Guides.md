@@ -1,4 +1,4 @@
-Every guide includes "[front matter](https://gohugo.io/content-management/front-matter/)", which is a small YAML document at the top of the file that defines a collection of metadata. [Example](https://raw.githubusercontent.com/vmware-tanzu/tanzu-dev-portal/main/content/guides/kubernetes/observability-prometheus-grafana-p1.md).
+Every guide includes "[front matter](https://gohugo.io/content-management/front-matter/)", which is a small YAML document at the top of the file that defines a collection of metadata. [Example](https://github.com/vmware-tanzu/tanzu-dev-portal/blob/main/content/guides/kubernetes/observability-prometheus-grafana-p1.md).
 
 
 |Tag|Description|

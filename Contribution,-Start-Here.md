@@ -29,6 +29,7 @@ This guide is meant to walk you throught the process of contributing content to 
   * I need to run tests locally, prior to submitting
 
 * [Committing Content to be Published](Contribution,-Committing-Content-(GitHub-Method))
+  * I need a checklist to ensure my content is ready, prior to opening a pull request
   * I need to commit and push my code back to my branch, and open a pull request
 
 

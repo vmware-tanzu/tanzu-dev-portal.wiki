@@ -1,5 +1,3 @@
-# Tanzu Developer Center Contribution Guide
-
 This guide is meant to walk you throught the process of contributing content to the Tanzu Developer Portal. This includes everything from ideation to review to eventual publishing.
 
 **NOTE**: Some of these processes are for VMware employees only. Such processes will be noted.

@@ -101,4 +101,4 @@ code content/guides/topic-name/guide-name.md
 
 | Previous Step | Next Step |
 | ------------- | --------- |
-| **[Prewriting / Ideation](Contribution,-Prewriting-Ideation-(GitHub-Method))** | **[Drafting Content](gh3-drafting-content.md)** |
+| **[Prewriting / Ideation](Contribution,-Prewriting-Ideation-(GitHub-Method))** | **[Drafting Content](Contribution,-Drafting-Content-(GitHub-Method))** |

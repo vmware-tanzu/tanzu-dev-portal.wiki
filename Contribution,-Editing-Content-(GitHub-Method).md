@@ -1,12 +1,9 @@
-# Tanzu Developer Center Contribution Guide
-
-
-## Editing Content
+# TDC Contribution Guide - Editing Content Prior to Submission
 
 Prior to submitting PR of a content post to the Tanzu Developer Center, all posts need to go through several formal reviews. The reviews which may be necessary for all posts are:
 
 
-### My content needs to be reviewed prior to submission
+## My content needs to be reviewed prior to submission
 
 1. **Technical review** (required) - Even if you are a subject matter expert for a particular piece of technology, all posts should first be reviewed for technical accuracy. The reviewer could be someone who is more knowledgable than you in the topic area. Or the reviewer could represent the audience you want to consume your content, and could review from a readability and understandability perspective.
 

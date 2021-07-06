@@ -22,12 +22,9 @@ These processes will walk you through writing your content in markdown, and fill
 8. **Outline and write or build content as normal**. With these tips, you are ready to draft your content. Good luck!
 
 
-## I need help with adding images to my content
-1. **Add images to the correct directory**. All images are stored under the `static/images` directory, and should conform to the format `/static/images/content-type/topic/post-name/image.png`. So for example, an ArgoCD guide would have images in `static/images/guides/ci-cd/argocd-gs/image1.png`. 
-   
-2. **Place diagrams or screenshots in a different directory**. Diagrams will have a boarder placed around them during render. As will screenshots. Place any diagrams in the lowest level directory called `diagrams`. To expand on the above example, a diagram should be placed in `static/images/guides/ci-cd/argocd-gs/diagrams/diagram1.png`. And for screenshots, `static/images/guides/ci-cd/argocd-gs/screenshots/diagram1.png`.
+## I need help with markdown, or adding images, videos, tweets, and callouts to my content
 
-3. **Link to these images in your content piece**. Links to images should be of the format `![info text here](images/content-type/topic/post-name/image.png)`. More information on formatting image links can be found in the [Tanzu Developer Center Style Guide](ref-styleguide.md).
+1. **See our [Shortcodes Reference](Reference, Shortcodes) page**. This page links to a markdown reference page, as well as provides content for adding shortcodes to embed various types of content for the Hugo platform.
 
 
 ## I need help filling out the front matter

@@ -27,4 +27,4 @@ Follow these processes if you need assistance prior to creating content. Example
 
 | Previous Step | Next Step |
 | ------------- | --------- |
-| **[Start Here](Contributing-Start-Here)** | **[Getting set up](Contributing-gh2-Env-Setup)** |
+| **[Start Here](Contribution-Start-Here)** | **[Getting set up](Contributing-gh2-Env-Setup)** |

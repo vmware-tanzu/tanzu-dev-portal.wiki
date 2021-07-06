@@ -24,7 +24,7 @@ These processes will walk you through writing your content in markdown, and fill
 
 ## I need help with markdown, or adding images, videos, tweets, and callouts to my content
 
-1. **See our [Shortcodes Reference](Reference, Shortcodes) page**. This page links to a markdown reference page, as well as provides content for adding shortcodes to embed various types of content for the Hugo platform.
+1. **See our [Shortcodes Reference](Reference,-Shortcodes) page**. This page links to a markdown reference page, as well as provides content for adding shortcodes to embed various types of content for the Hugo platform.
 
 
 ## I need help filling out the front matter

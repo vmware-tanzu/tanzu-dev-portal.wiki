@@ -1,12 +1,9 @@
-# Tanzu Developer Center Contribution Guide
-
-
-## Testing Content Locally
+# TDC Contribution Guide - Running Content Submission Tests Locally
 
 Once your content is submitted via a pull request, a set of automated tests will be run. To simplify this testing, and speed fixes, most of these tests can be run locally. Most of this section requires that you have gone through the [environment set up](gh2-env-setup.md) process already. 
 
 
-### I need to run tests locally, prior to submitting
+## I need to run tests locally, prior to submitting
 
 1. **Run the bulk of the automated tests locally**. This will run most of the automated GitHub Actions tests.  
     **NOTE**: Running these tests requires Docker to be running (On Mac OS X requires Docker Desktop 2.4 or newer)

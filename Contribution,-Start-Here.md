@@ -13,7 +13,7 @@ This guide is meant to walk you throught the process of contributing content to 
   * I have an idea for content to write, but I am not going to write it.
 
 
-* [Setting Up You Environment to Create Content](/contributing/gh2-env-setup.md)
+* [Setting Up You Environment to Create Content](Contribution,-Environment-Setup-(GitHub-Method))
   * I need to set up my local environment with the necessary tools to create and test content
   * I **AM NOT** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
   * I **AM** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally

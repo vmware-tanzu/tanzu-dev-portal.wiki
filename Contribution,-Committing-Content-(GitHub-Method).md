@@ -1,11 +1,8 @@
-# Tanzu Developer Center Contribution Guide
-
-
-## Commiting Content to be Published
+# TDC Contribution Guide - Committing Content to be Published
 
 After your content piece has been [drafted](gh3-drafting-content.md), [edited](gh4-editing-content.md), and [tested locally](gh5-testing-content.md), it's time to commit your content and open a pull request back to the Tanzu Developer Center GitHub repository. 
 
-### I need to commit and push my code back to my branch, and open a pull request
+## I need to commit and push my code back to my branch, and open a pull request
 
 1. **`add`, `commit`, and `push` your content to your branch**. If you are following this guide, it is assumed you know how to do this part. 
 

@@ -19,18 +19,18 @@ This guide is meant to walk you throught the process of contributing content to 
   * I **AM** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
   * I need to create a content starter template, and I'm not sure which one
 
-* [Drafting Content](contributing/gh3-drafting-content.md)
+* [Drafting Content](Contribution,-Drafting-Content-(GitHub-Method))
   * I would like some tips on drafting the body of my content
   * I need help with adding images to my content
   * I need help filling out the front matter
 
-* [Editing Content](contributing/gh4-editing-content.md)
+* [Editing Content](Contribution,-Editing-Content-(GitHub-Method))
   * My content needs to be reviewed prior to submission
 
-* [Testing Content Locally](contributing/gh5-testing-content.md)
+* [Testing Content Locally](Contribution,-Testing-Content-(GitHub-Method))
   * I need to run tests locally, prior to submitting
 
-* [Commiting Content to be Published](contributing/gh6-commiting-content.md)
+* [Committing Content to be Published](Contribution,-Committing-Content-(GitHub-Method))
   * I need to commit and push my code back to my branch, and open a pull request
 
 

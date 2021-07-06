@@ -1,12 +1,9 @@
-# Tanzu Developer Center Contribution Guide
-
-
-## Setting Up You Environment to Create Content
+# TDC Contribution Guide - Setting Up You Environment to Create Content
 
 This process will walk you through setting up your local environment to start writing content for the Tanzu Developer Center. This will also walk you through creating a starter template for each content type. **NOTE**: This process assumes that you are comfortable with GitHub, pull requests, forking, and writing content in markdown. If you want a less technical process, go here.
 
 
-### I need to set up my local environment with the necessary tools to create and test content
+## I need to set up my local environment with the necessary tools to create and test content
 
 1. **Install hugo**. The VMware Tanzu Developer Center uses [Hugo](https://gohugo.io/) to build the site from Markdown files. You'll need to [get Hugo](https://gohugo.io/getting-started/installing/) if you want to build and run the site locally. Make sure you install the extended version with SCSS/SASS support built in. This site pins hugo to a specific version (currently 0.82.0) to build so if you're using a different version, your experience may vary.
 
@@ -24,7 +21,7 @@ brew install npm
 brew install docker --cask
 ```
 
-### I **AM NOT** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
+## I **AM NOT** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
 
 1. **Clone the repository directly from the VMware Tanzu account**. This is the primary difference if you have admin rights. Instead of forking the repository, you can simply clone the 
 
@@ -38,7 +35,7 @@ git clone --recurse-submodules https://github.com/$GH_USERNAME/tanzu-dev-portal.
 git checkout -b $BRANCH_NAME
 ```
 
-### I **AM** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
+## I **AM** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
 1. **Fork the [Tanzu Developer Center](https://github.com/vmware-tanzu/tanzu-dev-portal)**. To submit new content to the Tanzu Developer Center, you first need to fork the repo so that later, you can submit a pull request. For more information about how to fork a GitHub repository, check [here](https://docs.github.com/en/github/getting-started-with-github/quickstart/fork-a-repo).
 
 2. **Clone your fork of the repository**. This will pull down your fork of the Tanzu Developer Center locally. NOTE: Make sure you are in a good working directory. 
@@ -54,7 +51,7 @@ git checkout -b $BRANCH_NAME
 ```
 
 
-### I need to create a content starter template, and I'm not sure which one
+## I need to create a content starter template, and I'm not sure which one
 
 1. **Decide on the type of content you want to create**. The following is a list of Hugo taxonomies currently used by the Tanzu Developer Center. In the description of each type are some high-level points about each one, and what type of content fits into each type. If you have questions about this, open a GitHub issue or ask the team on [Slack](https://vmware.slack.com/archives/C011DRHHDTL) (**VMware Employees only**)
 

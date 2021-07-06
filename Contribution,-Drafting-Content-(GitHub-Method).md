@@ -1,12 +1,9 @@
-# Tanzu Developer Center Contribution Guide
-
-
-## Drafting Content
+# TDC Contribution Guide - Drafting Initial Content
 
 These processes will walk you through writing your content in markdown, and filling out the Hugo [front matter](https://gohugo.io/content-management/front-matter/) tags.
 
 
-### I would like some tips on drafting the body of my content
+## I would like some tips on drafting the body of my content
 
 1. **Fill out the front matter block after the initial content has been drafted**. This way you will have a better idea of what title, description, and tags to fill in.
    
@@ -18,14 +15,14 @@ These processes will walk you through writing your content in markdown, and fill
 
 5. **Content should typically be written in second person (the "you" voice)**. Guides should be written as a 1:1 interaction. Therefore "you/your" is preferred to "we/our" or "me/my".
 
-3.  **For dates in the future**. It is okay to use a date in the future for a publish date. However this will have implications for previewing the content locally (see [testing content for more information on this](gh5-testing-content.md). 
+6.  **For dates in the future**. It is okay to use a date in the future for a publish date. However this will have implications for previewing the content locally (see [testing content for more information on this](gh5-testing-content.md). 
 
-6. **Check in regularly with the team at [#tanzu-developer-center](https://vmware.slack.com/archives/C011DRHHDTL)**. Ask any questions you may have. Get feedback on your content. Or just confirm your current status. 
+7. **Check in regularly with the team at [#tanzu-developer-center](https://vmware.slack.com/archives/C011DRHHDTL)**. Ask any questions you may have. Get feedback on your content. Or just confirm your current status. 
 
-7. **Outline and write or build content as normal**. With these tips, you are ready to draft your content. Good luck!
+8. **Outline and write or build content as normal**. With these tips, you are ready to draft your content. Good luck!
 
 
-### I need help with adding images to my content
+## I need help with adding images to my content
 1. **Add images to the correct directory**. All images are stored under the `static/images` directory, and should conform to the format `/static/images/content-type/topic/post-name/image.png`. So for example, an ArgoCD guide would have images in `static/images/guides/ci-cd/argocd-gs/image1.png`. 
    
 2. **Place diagrams or screenshots in a different directory**. Diagrams will have a boarder placed around them during render. As will screenshots. Place any diagrams in the lowest level directory called `diagrams`. To expand on the above example, a diagram should be placed in `static/images/guides/ci-cd/argocd-gs/diagrams/diagram1.png`. And for screenshots, `static/images/guides/ci-cd/argocd-gs/screenshots/diagram1.png`.
@@ -33,7 +30,7 @@ These processes will walk you through writing your content in markdown, and fill
 3. **Link to these images in your content piece**. Links to images should be of the format `![info text here](images/content-type/topic/post-name/image.png)`. More information on formatting image links can be found in the [Tanzu Developer Center Style Guide](ref-styleguide.md).
 
 
-### I need help filling out the front matter
+## I need help filling out the front matter
 
 1. **For blog posts** - Blog posts require a title, date, and author. Here is an example frontmatter section for a blog post:
 

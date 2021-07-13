@@ -53,7 +53,9 @@ git checkout -b $BRANCH_NAME
 
 ## I need to create a content starter template, and I'm not sure which one
 
-1. **Decide on the type of content you want to create**. The following is a list of Hugo taxonomies currently used by the Tanzu Developer Center. In the description of each type are some high-level points about each one, and what type of content fits into each type. If you have questions about this, open a GitHub issue or ask the team on [Slack](https://vmware.slack.com/archives/C011DRHHDTL) (**VMware Employees only**)
+1. **Decide on the type of content you want to create**. The following is a list of Hugo taxonomies currently used by the Tanzu Developer Center. In the description of each type are some high-level points about each one, and what type of content fits into each type. If you have questions about this, open a GitHub issue or ask the team on [Slack](https://vmware.slack.com/archives/C011DRHHDTL) (**VMware Employees only**). 
+
+    **Note**: Each of the following commands need to be run from the repository root directory (i.e. `/path/to/tanzu-dev-portal/`)
 
     * **Create a new Guide**. Guides are typically prescriptive learning paths. They often include a series of steps to write a program or deploy a tool. There are a couple taxonomies for guides. Use one of the following commands to create either a "What Is...?" or a "Getting Started" guide. Templates will be placed in the `/content/guides/` directory. The following will create a What Is Guide, for example:
 

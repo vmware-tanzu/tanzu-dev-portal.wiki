@@ -11,7 +11,7 @@ The same goes for screenshots. To add a screenshot to your content, using the ab
 To add these images to your blog or guide, use the following shortcode example in your markdown file:
 
 ```
-![Alt Text](static/images/guides/spring/building-spring-apps/image-1.png)
+![Alt Text](images/guides/spring/building-spring-apps/image-1.png)
 ```
 
 ## YouTube Videos

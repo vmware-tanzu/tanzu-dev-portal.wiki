@@ -11,6 +11,3 @@ Welcome to the tanzu-dev-portal wiki!
 * [Reference: Front Matter Tags - Blogs](Front-Matter-Tags-for-Blogs)
 * [Reference: Front Matter Tags - Videos](Front-Matter-Tags-for-Videos)
 
-## Tanzu TV
-
-* [Scheduling a Tanzu Tuesdays Episode](Schedule-Tanzu-Tuesday-Episode)

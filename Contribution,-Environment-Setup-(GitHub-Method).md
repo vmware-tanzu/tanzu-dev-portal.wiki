@@ -5,50 +5,54 @@ This process will walk you through setting up your local environment to start wr
 
 ## I need to set up my local environment with the necessary tools to create and test content
 
-1. **Install hugo**. The VMware Tanzu Developer Center uses [Hugo](https://gohugo.io/) to build the site from Markdown files. You'll need to [get Hugo](https://gohugo.io/getting-started/installing/) if you want to build and run the site locally. Make sure you install the extended version with SCSS/SASS support built in. This site pins hugo to a specific version (currently 0.82.0) to build so if you're using a different version, your experience may vary.
+1. **Install hugo**. The VMware Tanzu Developer Center uses [Hugo](https://gohugo.io/) to build the site from Markdown files. You'll need to [get Hugo](https://gohugo.io/getting-started/installing/) if you want to build and run the site locally. Make sure you install the extended version with SCSS/SASS support built in. This site pins hugo to a specific version (currently 0.82.0) to build so if you're using a different version, your experience may vary. To install this specific version, see the [gohugo GitHub releases page for 0.82.0](https://github.com/gohugoio/hugo/releases/tag/v0.82.0).
+
+     ```bash
+     brew install hugo
+     ```
 
 2. **Install NPM**. Hugo uses NPM to manage its local packages. If you don’t already have it installed, you will need it to move further.
 
-```bash
-brew install npm
-```
+     ```bash
+     brew install npm
+     ```
 
 3. **Install act**. [act](https://github.com/nektos/act/releases/tag/v0.2.20) is used to run GitHub Actions tests locally. The Tanzu Developer Center uses GitHub Actions to perform automated testing periodically, and on each pull request. **NOTE**: Currently, the tests break on `act` > v0.2.20, be sure to install [v0.2.20](https://github.com/nektos/act/releases/tag/v0.2.20).)
 
 4. Install Docker. Running automated test locally will require Docker to be running (On Mac OS X requires Docker Desktop 2.4 or newer)
 
-```bash
-brew install docker --cask
-```
+     ```bash
+     brew install docker --cask
+     ```
 
 ## I **AM NOT** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
 
 1. **Clone the repository directly from the VMware Tanzu account**. This is the primary difference if you have admin rights. Instead of forking the repository, you can simply clone the 
 
-```bash
-git clone --recurse-submodules https://github.com/$GH_USERNAME/tanzu-dev-portal.git
-```
+     ```bash
+     git clone --recurse-submodules https://github.com/$GH_USERNAME/tanzu-dev-portal.git
+     ```
 
 3. Create a working feature branch. This is the branch for which you will eventually submit your pull request.
 
-```bash
-git checkout -b $BRANCH_NAME
-```
+     ```bash
+     git checkout -b $BRANCH_NAME
+     ```
 
 ## I **AM** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
 1. **Fork the [Tanzu Developer Center](https://github.com/vmware-tanzu/tanzu-dev-portal)**. To submit new content to the Tanzu Developer Center, you first need to fork the repo so that later, you can submit a pull request. For more information about how to fork a GitHub repository, check [here](https://docs.github.com/en/github/getting-started-with-github/quickstart/fork-a-repo).
 
 2. **Clone your fork of the repository**. This will pull down your fork of the Tanzu Developer Center locally. NOTE: Make sure you are in a good working directory. 
 
-```bash
-git clone --recurse-submodules https://github.com/$GH_USERNAME/tanzu-dev-portal.git
-```
+     ```bash
+     git clone --recurse-submodules https://github.com/$GH_USERNAME/tanzu-dev-portal.git
+     ```
 
 3. Create a working feature branch. This is the branch for which you will eventually submit your pull request.
 
-```bash
-git checkout -b $BRANCH_NAME
-```
+     ```bash
+     git checkout -b $BRANCH_NAME
+     ```
 
 
 ## I need to create a content starter template, and I'm not sure which one
@@ -92,9 +96,9 @@ git checkout -b $BRANCH_NAME
     ```
 
 2. Open the template in your favorite markdown editor. I use Visual Studio Code, but any editor works. For example:
-```bash
-code content/guides/topic-name/guide-name.md
-```
+     ```bash
+     code content/guides/topic-name/guide-name.md
+     ```
 
 ---
 

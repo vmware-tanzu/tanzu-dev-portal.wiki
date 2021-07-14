@@ -1,4 +1,4 @@
-This page details the different content types posted on the Tanzu Developer Center. Use this reference if you are trying to decide what template to start with, or what to submit your content as.
+This page details the different content types posted on the Tanzu Developer Center. Use this reference if you are trying to decide what template to start with, or what to submit your content as. If you have questions about this, open a GitHub issue or ask the team on [Slack](https://vmware.slack.com/archives/C011DRHHDTL) (**VMware Employees only**).
 
 
 ## Guides

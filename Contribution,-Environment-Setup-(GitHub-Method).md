@@ -30,7 +30,7 @@ This process will walk you through setting up your local environment to start wr
 1. **Clone the repository directly from the VMware Tanzu account**. This is the primary difference if you have admin rights. Instead of forking the repository, you can simply clone the 
 
      ```bash
-     git clone --recurse-submodules https://github.com/$GH_USERNAME/tanzu-dev-portal.git
+     git clone --recurse-submodules https://github.com/vmware-tanzu/tanzu-dev-portal.git
      ```
 
 3. Create a working feature branch. This is the branch for which you will eventually submit your pull request.

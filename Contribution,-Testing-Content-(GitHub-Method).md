@@ -6,23 +6,27 @@ Once your content is submitted via a pull request, a set of automated tests will
 ## I need to run tests locally, prior to submitting
 
 1. **Run the bulk of the automated tests locally**. This will run most of the automated GitHub Actions tests.  
+
+     ```bash
+     cd tanzu-dev-portal
+     make test
+     ```
+
     **NOTE**: Running these tests requires Docker to be running (On Mac OS X requires Docker Desktop 2.4 or newer)
 
-```bash
-cd tanzu-dev-portal
-make test
-```
-
 2. **Run the automated spelling check test**. The automated test for checking spelling needs to be run separately if you want to run it prior to submitting.
-```bash
-make spell
-```
+     
+     ```bash
+     make spell
+     ```
 
 3. **Build a preview of the website**. As a final check, build the website locally and make sure your content looks as you intend. Especially look for markdown errors and images that aren't being shown. The website will be available at `http://localhost:1313/developer`.
-    **NOTE**: If your frontmatter date is in the future, it is okay to use a date in the future for a publish date. However this will have implications for previewing the website. If you use a future date for publishing, you will need to use the `hugo serve` command instead of `make preview` and you will need to include the `-F` flag to see the post when running hugo or hugo server to build the site on your local machine.
-```bash
-make preview
-```
+    
+     ```bash
+     make preview
+     ```
+
+     **NOTE**: You can set the front matter date in the future if you want the content to be visible on a specific date. However, you will need to use the `hugo serve` command instead of `make preview` and you will need to include the `-F` flag to see the post.
 
 4. **Fix any issues that come up during local tests**. Any build issues are unlikely if you are just submitting content. Most common issues, and their mitigation, are as follows:
     * **Broken links** - Broken links are a common issus when running `make test`. Here, simply double check your links and click on every link in your content during the preview of the website.

@@ -27,7 +27,7 @@ This process will walk you through setting up your local environment to start wr
 
 ## I **AM** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
 
-1. **Clone the repository directly from the VMware Tanzu account**. This is the primary difference if you have admin rights. Instead of forking the repository, you can simply clone the 
+1. **Clone the repository directly from the VMware Tanzu account**. This is the primary difference if you have admin rights. Instead of forking the repository, you can simply clone the main repository locally.
 
      ```bash
      git clone --recurse-submodules https://github.com/vmware-tanzu/tanzu-dev-portal.git
@@ -42,7 +42,7 @@ This process will walk you through setting up your local environment to start wr
 ## I **AM NOT** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
 1. **Fork the [Tanzu Developer Center](https://github.com/vmware-tanzu/tanzu-dev-portal)**. To submit new content to the Tanzu Developer Center, you first need to fork the repo so that later, you can submit a pull request. For more information about how to fork a GitHub repository, check [here](https://docs.github.com/en/github/getting-started-with-github/quickstart/fork-a-repo).
 
-2. **Clone your fork of the repository**. This will pull down your fork of the Tanzu Developer Center locally. NOTE: Make sure you are in a good working directory. 
+2. **Clone your fork of the repository**. This will pull down your fork of the Tanzu Developer Center locally.  
 
      ```bash
      git clone --recurse-submodules https://github.com/$GH_USERNAME/tanzu-dev-portal.git

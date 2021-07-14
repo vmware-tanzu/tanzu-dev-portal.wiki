@@ -21,7 +21,10 @@ After your content piece has been [drafted](gh3-drafting-content.md), [edited](g
 1. **`add`, `commit`, and `push` your content to your branch**. If you are following this guide, it is assumed you know how to do this part. 
 
 2. **Open the pull request**. Again, if you are following this guide, it is assumed you know how to do this part.
+
     **NOTE**: Adding a `[WIP]` to your pull request title will let the team know not to merge your PR yet, and that you are just looking for reviews or comments. Please add additional comments to your PR if using this tag detailing what you are looking for.
+
+    **NOTE**: If you are updating an existing topic on the Dev Center with new content, make sure to add a link to the new existing in your pull request. 
 
 3. **Here's what to expect next**. Once you open the pull request, a few things are going to happen:
    1. **Automated tests are run** - Just like the tests you ran locally, the tests will run again once you open the pull request. These will take a few minutes to run.

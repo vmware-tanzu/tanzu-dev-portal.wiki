@@ -15,7 +15,7 @@ These processes will walk you through writing your content in markdown, and fill
 
 5. **Content should typically be written in second person (the "you" voice)**. Guides should be written as a 1:1 interaction. Therefore "you/your" is preferred to "we/our" or "me/my".
 
-6.  **For dates in the future**. It is okay to use a date in the future for a front matter publish date. However this will have implications for previewing the content locally (see [testing content for more information on this](gh5-testing-content.md). 
+6.  **For dates in the future**. You can set the front matter date in the future if you want the content to be visible on a specific date. However this will have implications for previewing the content locally (see [testing content for more information on this](gh5-testing-content.md). 
 
 7. **Check in regularly with the team at [#tanzu-developer-center](https://vmware.slack.com/archives/C011DRHHDTL)**. Ask any questions you may have. Get feedback on your content. Or just confirm your current status. 
 

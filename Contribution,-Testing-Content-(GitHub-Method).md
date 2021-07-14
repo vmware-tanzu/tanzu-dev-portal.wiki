@@ -26,7 +26,7 @@ Once your content is submitted via a pull request, a set of automated tests will
      make preview
      ```
 
-     **NOTE**: You can set the front matter date in the future if you want the content to be visible on a specific date. However, you will need to use the `hugo serve` command instead of `make preview` and you will need to include the `-F` flag to see the post.
+     **NOTE**: You can set the front matter date in the future if you want the content to be visible on a specific date. However, you will need to use the `hugo server` command instead of `make preview` and you will need to include the `-F` flag to see the post.
 
 4. **Fix any issues that come up during local tests**. Any build issues are unlikely if you are just submitting content. Most common issues, and their mitigation, are as follows:
     * **Broken links** - Broken links are a common issus when running `make test`. Here, simply double check your links and click on every link in your content during the preview of the website.

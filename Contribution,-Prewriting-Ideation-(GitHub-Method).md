@@ -6,12 +6,16 @@ Follow these processes if you need assistance prior to creating content. Example
 ## I want to create content for the Tanzu Developer Center, but I **don’t** know what to write.
 
 1. **Check the [content backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7)**. This is a GitHub kanban board where we track our content backlog, and content creation status. Use filters for “Content” + other technology options to discover topics of interest. **NOTE**: Options for content topics are not limited to what is on this board, nor do you have to stick exactly to these topics. They are there to give contributors ideas for content needs.
-2. **Check with team at [#tanzu-developer-center](https://vmware.slack.com/archives/C011DRHHDTL) (VMware Employees Only)**. Regardless if you pick an option from the content backlog, or have your own idea, it is a good idea to check-in with the Tanzu Developer Center team to ensure the idea is likely to be accepted.
+
+2. **Explore specific technology areas on the [Tanzu Developer Center website](https://tanzu.vmware.com/developer/)**. If the topic you are researching is missing set context such as a “What is?” or “Getting Started”, you just found a great opportunity to contribute introductory content to the Dev Center, before moving on to creating more advanced topics. 
+
+3. **Check with team at [#tanzu-developer-center](https://vmware.slack.com/archives/C011DRHHDTL) (VMware Employees Only)**. Regardless if you pick an option from the content backlog, or have your own idea, it is a good idea to check-in with the Tanzu Developer Center team to ensure the idea is likely to be accepted.
 
 
 ## I want to create content for the Tanzu Developer Center, and I **do** know what to write.
 
-1. **Check the [content guidelines](https://docs.google.com/document/u/1/d/1sEjhd0pUID_K4m7928MwNfO8JEPsQ2YxQYI7de1RKRI/edit) (VMware Employees Only)**. This document discusses the types and levels of content which are a good fit for the Tanzu Developer Center. 
+1. **Review the [Tanzu Developer Center website](https://tanzu.vmware.com/developer/)**. Take some time to check out all [guides](https://tanzu.vmware.com/developer/guides/), [blogs](https://tanzu.vmware.com/developer/blog/), [videos](https://tanzu.vmware.com/developer/videos/) and [workshops](https://tanzu.vmware.com/developer/workshops/) about your topic on the Tanzu Developer Center. You’ll want to ensure the content you contribute is new and distinct to the Dev Center.
+ 
 2. **Check with team at [#tanzu-developer-center](https://vmware.slack.com/archives/C011DRHHDTL) (VMware Employees Only)**. It is a good idea to check your idea with the Tanzu Developer Center team to ensure the idea is likely to be accepted.
 
 ## I have an idea for content to write, but I am not going to write it.

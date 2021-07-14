@@ -89,7 +89,7 @@ This process will walk you through setting up your local environment to start wr
         make video.my-video
         ```
 
-   * **Create a new Agile Practice**. Templates will be placed in the `/content/practices` directory. The following command will create an Agile Practice, for example.
+   * **Create a new Agile Practice** (**VMware Employees Only**). Templates will be placed in the `/content/practices` directory. The following command will create an Agile Practice, for example.
          
          make practice.a-new-practice
          

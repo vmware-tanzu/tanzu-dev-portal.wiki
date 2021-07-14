@@ -57,7 +57,7 @@ This process will walk you through setting up your local environment to start wr
 
 ## I need to create a content starter template, and I'm not sure which one
 
-1. **Decide on the type of content you want to create**. The following is a list of Hugo taxonomies currently used by the Tanzu Developer Center. In the description of each type are some high-level points about each one, and what type of content fits into each type. If you have questions about this, open a GitHub issue or ask the team on [Slack](https://vmware.slack.com/archives/C011DRHHDTL) (**VMware Employees only**). 
+1. **Decide on the type of content you want to create**. The following is a list of [Hugo archetypes](https://gohugo.io/content-management/archetypes/) currently used by the Tanzu Developer Center. In the description of each type are some high-level points about each one, and what type of content fits into each type. If you have questions about this, open a GitHub issue or ask the team on [Slack](https://vmware.slack.com/archives/C011DRHHDTL) (**VMware Employees only**). 
 
     **Note**: Each of the following commands need to be run from the repository root directory (i.e. `/path/to/tanzu-dev-portal/`)
 

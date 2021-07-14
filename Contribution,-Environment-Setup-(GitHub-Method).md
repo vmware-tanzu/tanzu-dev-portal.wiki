@@ -57,43 +57,42 @@ This process will walk you through setting up your local environment to start wr
 
 ## I need to create a content starter template, and I'm not sure which one
 
-1. **Decide on the type of content you want to create**. The following is a list of [Hugo archetypes](https://gohugo.io/content-management/archetypes/) currently used by the Tanzu Developer Center.  
+1. **Decide on the type of content you want to create**. The following is a list of [Hugo archetypes](https://gohugo.io/content-management/archetypes/) currently used by the Tanzu Developer Center. For more information about these archetypes, and help deciding which one your content fits in, see [Reference: Content Types](Reference,-Content-Types). 
 
     **Note**: Each of the following commands need to be run from the repository root directory (i.e. `/path/to/tanzu-dev-portal/`)
 
-    * **Create a new Guide**. Guides are typically prescriptive learning paths. They often include a series of steps to write a program or deploy a tool. There are a couple taxonomies for guides. Use one of the following commands to create either a "What Is...?" or a "Getting Started" guide. Templates will be placed in the `/content/guides/` directory. The following will create a What Is Guide, for example:
+    * **Create a new Guide**. Templates will be placed in the `/content/guides/` directory. The following will create a What Is Guide, for example:
 
-    ```bash
-    make guide.wi.spring.spring-boot-what-is
-    ```
-    to create a Getting Started Guide:
-    ```bash
-    make guide.gs.spring.spring-boot-gs
-    ```
+         ```sh
+         make guide.wi.spring.spring-boot-what-is
+         ```
+         to create a Getting Started Guide:
+         ```sh
+         make guide.gs.spring.spring-boot-gs
+         ```
 
-   * **Create a new blog post**. Blog posts are typically informative, and timely. Product announcements, or “thought leadership” posts often fall into this category. Templates will be placed in the `/content/blogs` directory. The following command will create a blog post, for example. 
+   * **Create a new blog post**. Templates will be placed in the `/content/blogs` directory. The following command will create a blog post, for example. 
 
-   ```bash
-   make blog.my-post
-   ```
+        ```sh
+        make blog.my-post
+        ```
 
-   * **Create a new Code Sample**. Code samples are often used in conjunction with guides or blog posts, and are used to provide a static representation of code at the time it was written. Templates will be placed in the `/content/samples` directory. The following command will create a code sample, for example. 
+   * **Create a new Code Sample**. Templates will be placed in the `/content/samples` directory. The following command will create a code sample, for example. 
 
-   ```bash
-   make sample.my-sample
-   ```
+        ```sh
+        make sample.my-sample
+        ```
 
-   * **Create a new Video**. These are markdown formatted video templates to provide some context around your video hosted on the Tanzu Developer Center. Your video should be uploaded to the VMwareTanzu YouTube channel first. For help with this reach out in the [#tanzu-developer-center](https://vmware.slack.com/archives/C011DRHHDTL) channel (VMware employees only). Templates will be placed in the `/content/videos directory`. The following command will create a video template, for example.
+   * **Create a new Video**. Templates will be placed in the `/content/videos directory`. The following command will create a video template, for example.
 
-   ```bash
-   make video.my-video
-   ```
+        ```sh
+        make video.my-video
+        ```
 
-   * **Create a new Agile Practice**. Practices are typically written by the Labs team, and are typically around the practices that Tanzu Labs facilitates. if you are interested in creating a Practices post, you should look at their contribution process [here](https://confluence.eng.vmware.com/display/VPL/Contributing+to+the+Tanzu+Practices), and engage with that team at [#tanzu-practices-site](https://vmware.slack.com/archives/CA5D97T6H). Once your draft is ready, you can come back to the review process in this guide, here. Templates will be placed in the `/content/practices` directory. The following command will create an Agile Practice, for example.
-
-    ```bash
-    make practice.a-new-practice
-    ```
+   * **Create a new Agile Practice**. Templates will be placed in the `/content/practices` directory. The following command will create an Agile Practice, for example.
+         
+         make practice.a-new-practice
+         
 
 2. Open the template in your favorite markdown editor. I use Visual Studio Code, but any editor works. For example:
      ```bash

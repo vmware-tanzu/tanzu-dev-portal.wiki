@@ -14,8 +14,8 @@ This guide is meant to walk you throught the process of contributing content to 
 
 * [Setting Up You Environment to Create Content](Contribution,-Environment-Setup-(GitHub-Method))
   * I need to set up my local environment with the necessary tools to create and test content
-  * I **AM NOT** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
   * I **AM** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
+  * I **AM NOT** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
   * I need to create a content starter template, and I'm not sure which one
 
 * [Drafting Content](Contribution,-Drafting-Content-(GitHub-Method))

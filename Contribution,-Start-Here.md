@@ -19,7 +19,7 @@ This guide is meant to walk you throught the process of contributing content to 
   * I need to create a content starter template, and I'm not sure which one
 
 * [Drafting Content](Contribution,-Drafting-Content-(GitHub-Method))
-  * I would like some tips on drafting the body of my content
+  * I would like some tips on drafting Guides, Blogs, and other written content
   * I need help with adding images to my content
   * I need help filling out the front matter
 

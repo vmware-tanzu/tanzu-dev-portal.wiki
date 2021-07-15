@@ -2,6 +2,7 @@
 
 After your content piece has been [drafted](gh3-drafting-content.md), [edited](gh4-editing-content.md), and [tested locally](gh5-testing-content.md), it's time to commit your content and open a pull request back to the Tanzu Developer Center GitHub repository. 
 
+
 ## I need a checklist to ensure my content is ready, prior to opening a pull request
 
 1. [ ] I have added a card to the [GitHub Content Backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7) and/or moved it to the proper column. (See [Content Prewriting and Ideation](Contribution,-Prewriting-Ideation-(GitHub-Method))

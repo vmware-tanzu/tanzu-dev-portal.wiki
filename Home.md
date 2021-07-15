@@ -2,7 +2,7 @@ Welcome to the tanzu-dev-portal wiki!
 
 ## Contribution Guide
 
-* [Contribution Guide: GitHub Method - Start Here](Contribution,-Start-Here)
+* [Contribution Guide: GitHub Method - Start Here](Contribution,-Start-Here-(GitHub-Method))
 
 ## References
 

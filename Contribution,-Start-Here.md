@@ -34,7 +34,5 @@ This guide is meant to walk you throught the process of contributing content to 
   * I need a checklist to ensure my content is ready, prior to opening a pull request
   * I need to commit and push my code back to my branch, and open a pull request
 
-
-## Table of Contents - Contribute via Google Docs
-
-* TODO
+* [Content Next Steps](Contribution,-Next-Steps)
+  * I want to amplify my content via social media

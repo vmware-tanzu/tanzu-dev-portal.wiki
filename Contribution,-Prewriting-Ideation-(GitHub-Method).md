@@ -3,6 +3,20 @@
 Follow these processes if you need assistance prior to creating content. Example: coming up with content ideas, or ensuring your idea is right for the Tanzu Developer Center.
 
 
+## Is my content a good fit for the Tanzu Developer Center?
+
+1. **Your content might be a good fit if it**:
+     * Introduces new and distinct content not yet published to the Dev Center.
+     * Discusses a technology that is free, a freemium, a free trial, or open source. SaaS options can also be an option.
+     * Is technical, educational, and preferably actionable.
+     * Is relevant to software developer teams. For example, cloud native, app development, and app platform config.
+
+2. **Your content might NOT be a good fit if it**:
+     * Contains duplicate or similar content already published in the Dev Center.
+     * Discusses a technology that requires the reader to buy a license or speak to a sales rep.
+     * Refers to infrastructure ops such as vSphere, VSAN, and NSX.
+
+
 ## I want to create content for the Tanzu Developer Center, but I **don’t** know what to write.
 
 1. **Check the [content backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7)**. This is a GitHub kanban board where we track our content backlog, and content creation status. Use filters for “Content” + other technology options to discover topics of interest. **NOTE**: Options for content topics are not limited to what is on this board, nor do you have to stick exactly to these topics. They are there to give contributors ideas for content needs.

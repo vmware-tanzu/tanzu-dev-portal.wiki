@@ -3,7 +3,7 @@
 These processes will walk you through writing your content in markdown, and filling out the Hugo [front matter](https://gohugo.io/content-management/front-matter/) tags.
 
 
-## I would like some tips on drafting the body of my content
+## I would like some tips on drafting Guides, Blogs, and other written content
 
 1. **Fill out the front matter block after the initial content has been drafted**. This way you will have a better idea of what title, description, and tags to fill in.
    

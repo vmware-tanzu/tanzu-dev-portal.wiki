@@ -9,17 +9,29 @@ These processes will walk you through writing your content in markdown, and fill
    
 2. **Utilize the outline provided in the starter template**. In the previous step, you created a starter template for your content. These are minimal starters, but best practice is to start with these 
 
-3. **Start Headings with Level 2 (`##`)**. The level 1 Heading will render from the title in the front matter, so subsequent headings should be level 2 or lower. 
+3. **Start Headings with Level 2 (`##`)**. The level 1 Heading will render from the title in the front matter, so subsequent headings should be level 2 or lower. Level 2 headers automatically create anchors, and is included in the right-hand navigation.
 
 4. Utilize the [VMware style guide](https://www.vmware.com/content/dam/brand/photography-only/guidelines/writing-and-naming/editorial-style-guide/marketing-editorial-style-guide.pdf) (**VMware employees only**) and the [TDC style guide](https://docs.google.com/document/d/1XsGW4hqRaPgSo7Ihh0-C8e6VjDbkVlWL7G6GgVK1SeQ/edit) (**VMware employees only**). These will help with how to format things like lists, how to format in-line code, code blocks, proper names, etc. And this will make editing easier in later steps.
 
 5. **Content should typically be written in second person (the "you" voice)**. Guides should be written as a 1:1 interaction. Therefore "you/your" is preferred to "we/our" or "me/my".
+
+6. **Make sure to include all text with your images**. This is primarily for accessibility reasons. See the [Reference page for images](Reference,-Shortcodes) for more information.
 
 6.  **For dates in the future**. You can set the front matter date in the future if you want the content to be visible on a specific date. However this will have implications for previewing the content locally (see [testing content for more information on this](gh5-testing-content.md). 
 
 7. **Check in regularly with the team at [#tanzu-developer-center](https://vmware.slack.com/archives/C011DRHHDTL)**. Ask any questions you may have. Get feedback on your content. Or just confirm your current status. 
 
 8. **Outline and write or build content as normal**. With these tips, you are ready to draft your content. Good luck!
+
+
+## I would like some tips on building Videos
+
+1. **Be considerate of the viewers time**. Generally the shorter the video, the better. A 2-3 minute video is a great target. A video that runs over 5 minutes is probably too long. Consider if it makes sense to break things up into smaller videos.
+
+2. **Get to the point of your video ASAP**. Begin by introducing yourself. Summarize the video in a sentence or two, Then jump right in!
+For VMware videos, always include [VMware bumpers](https://www.vmware.com/content/dam/brand/full-access/video-assets/universal-video-elements/VMware-Video-Elements-2021.zip) before and after the video.
+
+3. **Use subtitles**. We strongly recommend that you use subtitles in your video so that it is easily enjoyed by all. There are many editing tools that come with the ability to add subtitles. For demos, ensure that the terminal font is clear and readable. Remember that a video may not always be viewed full screen. It’s better to go bigger.
 
 
 ## I need help with markdown, or adding images, videos, tweets, and callouts to my content

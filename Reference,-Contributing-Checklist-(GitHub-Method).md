@@ -1,0 +1,17 @@
+Use this checklist to ensure your contribution process is complete.
+
+1. [ ] I have added a card to the [GitHub Content Backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7) and/or moved it to the proper column. (See [Content Prewriting and Ideation](Contribution,-Prewriting-Ideation-(GitHub-Method))
+2. [ ] I have kept the Tanzu Developer Center Team in the loop via [Slack](https://vmware.slack.com/archives/C011DRHHDTL) or email.
+3. [ ] My content is drafted in accordance with existing style guides and best practices. See [Drafting Content](Contribution,-Drafting-Content-(GitHub-Method)) 
+4. [ ] The front matter (metadata) is filled out completely (e.g. description, topics, tags, author, etc - as appropriate for the content type). See [Drafting Content](Contribution,-Drafting-Content-(GitHub-Method))
+5. [ ] My content has been reviewed by my team for technical accuracy. See [Editing Content](Contribution,-Editing-Content-(GitHub-Method))
+6. [ ] My content has beed reviewed and edited by a copy editor. See [Editing Content](Contribution,-Editing-Content-(GitHub-Method))
+7. [ ] If applicable, my content has gone through a legal review. See [Editing Content](Contribution,-Editing-Content-(GitHub-Method))
+8. [ ] I have tested my content locally and everything passes. See [Testing Content](Contribution,-Testing-Content-(GitHub-Method))
+
+The following can be done after the initial content PR has been submitted
+
+9. [ ] I have filled out the Social Media request form (optional) (**VMware Employees Only**). See [Next Steps](Contribution,-Next-Steps)
+10. [ ] I have created an author page and opened a pull request to get it added. See [Next Steps](Contribution,-Next-Steps)
+
+**Congratulations! You are done!**

@@ -3,6 +3,7 @@ Welcome to the tanzu-dev-portal wiki!
 ## Contribution Guide
 
 * [Contribution Guide: GitHub Method - Start Here](Contribution,-Start-Here-(GitHub-Method))
+  * [Reference: Content Contribution Checklist (GitHub Method)](Reference,-Contributing-Checklist-(GitHub-Method))
 
 ## References
 

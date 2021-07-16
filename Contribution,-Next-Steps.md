@@ -3,6 +3,13 @@
 Congratulations! Your submitted content has been published. But there are a couple more steps you may want to consider. Those are detailed here.
 
 
+## I want to amplify my content via social media (**VMware Employees Only**)
+
+1. **Fill out the Social Media teams request form**. Because this guide is primarily self-service, [here](https://docs.google.com/forms/d/e/1FAIpQLSfyWYEL6XvDRfMRW1GBfYKV4Aq3Li2EzBz0HY8fE37Y2tSoRw/viewform) is the link to the Social Media Teams Request Form. Fill it out and they will take it from there. 
+
+2. **If you think it is applicable, be sure to add our hashtag**. At the end of the form, there will be a section to add additional hashtags to the end of the post. For most content on the Tanzu Developer Center, the `#TanzuDeveloper` hashtag should be applicable; however only add it if the content would be applicable to a developer specifically. 
+
+
 ## This is my first time contributing to the Tanzu Developer Center, so I need to create an Author page
 
 1. **Create a `Team` template**. A `Team` is just a content type in the Tanzu Developer Center (like a Guide, Blog, or Video). This is just an author page where you can post your bio, role, picture, skills, links to your GitHub and social media platforms, and the like. Just like other content types, templates will be placed in the `/content/team` directory. The following command will create a code sample, for example.
@@ -42,9 +49,3 @@ Congratulations! Your submitted content has been published. But there are a coup
     ```
 
 4. **Push your changes and open a pull request as necessary**. An author page can be created separately from the initial content and neither is dependent on the other. That said, you can submit both on the same PR if you want. For more information on committing, pushing, and creating a PR, see [Contributing Content](https://github.com/vmware-tanzu/tanzu-dev-portal/wiki/Contribution,-Committing-Content-(GitHub-Method)#i-need-to-commit-and-push-my-code-back-to-my-branch-and-open-a-pull-request).
-
-## I want to advertise my content on the Tanzu social media platforms (**VMware Employees Only**)
-
-1. **Fill out the Social Media teams request form**. Because this guide is primarily self-service, [here](https://docs.google.com/forms/d/e/1FAIpQLSfyWYEL6XvDRfMRW1GBfYKV4Aq3Li2EzBz0HY8fE37Y2tSoRw/viewform) is the link to the Social Media Teams Request Form. Fill it out and they will take it from there. 
-
-2. **If you think it is applicable, be sure to add our hashtag**. At the end of the form, there will be a section to add additional hashtags to the end of the post. For most content on the Tanzu Developer Center, the `#TanzuDeveloper` hashtag should be applicable; however only add it if the content would be applicable to a developer specifically. 

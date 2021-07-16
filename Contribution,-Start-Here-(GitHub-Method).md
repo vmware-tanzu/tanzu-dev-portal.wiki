@@ -35,4 +35,5 @@ This guide is meant to walk you throught the process of contributing content to 
   * I need to commit and push my code back to my branch, and open a pull request
 
 * [Content Next Steps](Contribution,-Next-Steps)
-  * I want to amplify my content via social media
+  * I want to amplify my content via social media (**VMware Employees Only**)
+  * This is my first time contributing to the Tanzu Developer Center, so I need to create an Author page

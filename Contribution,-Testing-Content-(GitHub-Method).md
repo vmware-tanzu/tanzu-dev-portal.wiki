@@ -31,9 +31,3 @@ Once your content is submitted via a pull request, a set of automated tests will
 4. **Fix any issues that come up during local tests**. Any build issues are unlikely if you are just submitting content. Most common issues, and their mitigation, are as follows:
     * **Broken links** - Broken links are a common issus when running `make test`. Here, simply double check your links and click on every link in your content during the preview of the website.
     * **Spelling Errors** - These are very common errors found during `make spell`. Here, it is preferred that fixes are prioritized as fixing any spelling mistakes, rewording your content to use a different word if possible, then add the word to `custom_dict.txt` for words that should not be flagged. This file is in the repositories root directory. It gets sorted as a pre-commit hook so you can just add your entries to the end of the file and not worry about the order.
-
----
-
-| Previous Step | Next Step |
-| ------------- | --------- |
-| **[Editing content](Contribution,-Editing-Content-(GitHub-Method))** | **[Committing Content](Contribution,-Committing-Content-(GitHub-Method))** |

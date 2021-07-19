@@ -11,3 +11,9 @@ We have a reference page for that. See [Reference: Contributing Checklist (GitHu
 ## I need to submit my content to be published on the Tanzu Developer Center
 
 1. **Submit your content via out Google Form**. This form will ask you a handful of questions which, if you have gone through the above [checklist](Reference,-Contributing-Checklist-(Google-Docs-Method)) you should be ready to answer.
+
+---
+
+| Previous Step | Next Step |
+| ------------- | --------- |
+| **[Editing content](Contribution,-Editing-Content-(GitHub-and-Google-Docs-Method))** | **[Creating an Author page](Contribution,-Creating-Author-Page-(GitHub-Method))** (If you have not yet done it)(**TODO**)|

@@ -15,7 +15,7 @@ This guide is meant to walk you through the process of contributing content to t
 * [Setting Up You Environment to Create Content](Contribution,-Environment-Setup-(Google-Docs-Method))
   * I need to set up my local environment with the necessary tools to create and test content locally
 
-* [Drafting Content](Contribution,-Drafting-Content-(GitHub-Method))
+* [Drafting Content](Contribution,-Drafting-Content-(Google-Docs-Method))
   * I would like some tips on drafting Guides, Blogs, and other written content
   * I would like some tips on building Videos
   * I need help with adding images to my content

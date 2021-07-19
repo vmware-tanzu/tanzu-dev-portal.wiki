@@ -25,6 +25,3 @@ This guide is meant to walk you through the process of contributing content to t
   * I need a checklist to ensure my content is ready to submit to the Tanzu Developer Center
   * I need to submit my content to be published on the Tanzu Developer Center
 
-* [Content Next Steps](Contribution,-Next-Steps)
-  * I want to amplify my content via social media (**VMware Employees Only**)
-  * This is my first time contributing to the Tanzu Developer Center, so I need to create an Author page

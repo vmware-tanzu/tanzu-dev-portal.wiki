@@ -18,10 +18,8 @@ This guide is meant to walk you through the process of contributing content to t
 * [Drafting Content](Contribution,-Drafting-Content-(Google-Docs-Method))
   * I would like some tips on drafting Guides, Blogs, and other written content
   * I would like some tips on building Videos
-  * I need help with adding images to my content
-  * I need help filling out the front matter
 
-* [Editing Content](Contribution,-Editing-Content-(GitHub-Method))
+* [Editing Content](Contribution,-Editing-Content-(GitHub-and-Google-Docs-Method))
   * My content needs to be reviewed prior to submission
 
 * [Testing Content Locally](Contribution,-Testing-Content-(GitHub-Method))

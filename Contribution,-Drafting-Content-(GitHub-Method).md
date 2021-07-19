@@ -142,9 +142,3 @@ For VMware videos, always include [VMware bumpers](https://www.vmware.com/conten
      - Event Streaming
      ---
      ```
-
----
-
-| Previous Step | Next Step |
-| ------------- | --------- |
-| **[Getting set up](Contribution,-Environment-Setup-(GitHub-Method))** | **[Editing Content](Contribution,-Editing-Content-(GitHub-Method))** |

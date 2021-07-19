@@ -12,6 +12,8 @@ We have a reference page for that. See [Reference: Contributing Checklist (Googl
 
 1. **Submit your content via out Google Form**. This form will ask you a handful of questions which, if you have gone through the above [checklist](Reference,-Contributing-Checklist-(Google-Docs-Method)) you should be ready to answer.
 
+    [Link to Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdjRXYGqInhyyQoid1TgZMU5s5sHI1yCXLarNmpEMxoFlzebw/viewform)
+
 2. **Here's what to expect next**. Once you submit the Google Form, a few things are going to happen:
    1. **Someone may reach out to you with clarifying questions** - Typically within the next day, someone on the Tanzu Developer Center team will reach out to you with questions, or at least to let you know they received your submission and are working on it, or laying out a plan for timing. If somehow things slip through the cracks, feel free to ping the team on [Slack](https://vmware.slack.com/archives/C011DRHHDTL) (**VMware Employees Only**), and make sure someone has seen your submission.
    2. **A team review** - Someone from the team will review your content to ensure everything looks okay and the content is a good fit for the Tanzu Developer Center. Here there may be some back-and-forth between the author and the team regarding changes.

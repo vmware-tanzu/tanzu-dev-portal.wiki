@@ -1,6 +1,6 @@
 # TDC Contribution Guide - Setting Up You Environment to Create Content
 
-This process will walk you through setting up your local environment to start writing content for the Tanzu Developer Center. This will also walk you through creating a starter template for each content type. **NOTE**: This process assumes that you are comfortable with GitHub, pull requests, forking, and writing content in markdown. If you want a less technical process, go here.
+This process will walk you through setting up your local environment to start writing content for the Tanzu Developer Center. This will also walk you through creating a starter template for each content type. 
 
 
 ## I need to set up my local environment with the necessary tools to create and test content

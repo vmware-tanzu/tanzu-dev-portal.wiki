@@ -26,9 +26,3 @@ For VMware videos, always include [VMware bumpers](https://www.vmware.com/conten
 3. **Use subtitles**. We strongly recommend that you use subtitles in your video so that it is easily enjoyed by all. There are many editing tools that come with the ability to add subtitles. For demos, ensure that the terminal font is clear and readable. Remember that a video may not always be viewed full screen. It’s better to go bigger.
 
 4. **The Tanzu Developer Center only hosts already-published videos**. Once published (on YouTube for example), you can create a new video template under /content/videos (see [how to create a starter template](https://github.com/vmware-tanzu/tanzu-dev-portal/wiki/Contribution,-Environment-Setup-(GitHub-Method)#i-need-to-create-a-content-starter-template-and-im-not-sure-which-one) for more information) to provide informative context around the video. For assistance publishing your video, please contact the Social Media team (**VMware Employees Only**).
-
----
-
-| Previous Step | Next Step |
-| ------------- | --------- |
-| **[Getting set up](Contribution,-Environment-Setup-(GitHub-Method))** | **[Editing Content](Contribution,-Editing-Content-(GitHub-and-Google-Docs-Method))** |

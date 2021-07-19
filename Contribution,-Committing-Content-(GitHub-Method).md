@@ -29,4 +29,4 @@ We have a reference page for that. See [Reference: Contributing Checklist (GitHu
 
 | Previous Step | Next Step |
 | ------------- | --------- |
-| **[Editing content](Contribution,-Editing-Content-(GitHub-Method))** | **[Creating an Author page](Contribution,-Creating-Author-Page-(GitHub-Method))** (If you have not yet done it)(**TODO**)|
+| **[Editing content](Contribution,-Editing-Content-(GitHub-and-Google-Docs-Method))** | **[Creating an Author page](Contribution,-Creating-Author-Page-(GitHub-Method))** (If you have not yet done it)(**TODO**)|

@@ -13,9 +13,3 @@ Prior to submitting PR of a content post to the Tanzu Developer Center, all post
     **NOTE**: for VMware employees, we have copy editors available on staff. Ask the team on [Slack](https://vmware.slack.com/archives/C011DRHHDTL) if you need help. However, **our copy editors do not work with GitHub**, and prefer Google Docs (or Word of you don't have access to Google Docs). Keeping content in a markdown format is generally fine. If you are submitting your content via a GitHub pull request, **it is your responsibility to find a way to get your content into this format, edited by one of our editors, and back again**. 
 
 3. **Legal Review** (may be required) (**VMware employees only**) - If your content deals with a VMware commercial product directly, or fi it includes forward looking statements about products or features, or if you think it might be required, submit your content for Legal review. This should be done after technical review and copy editing, and may require your content to go back through copy editing if the changes are significant. 
-
----
-
-| Previous Step | Next Step |
-| ------------- | --------- |
-| **[Drafting content](Contribution,-Drafting-Content-(GitHub-Method))** | **[Testing Content](Contribution,-Testing-Content-(GitHub-Method))** |

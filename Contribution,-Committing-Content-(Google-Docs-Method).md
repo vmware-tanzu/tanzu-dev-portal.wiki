@@ -19,9 +19,3 @@ We have a reference page for that. See [Reference: Contributing Checklist (Googl
    2. **A team review** - Someone from the team will review your content to ensure everything looks okay and the content is a good fit for the Tanzu Developer Center. Here there may be some back-and-forth between the author and the team regarding changes.
    3. **A deployment preview will be sent to you** - Once the content in the Google Doc is agreed upon and ready, a preview link will be sent to you where your content is staged in its final format. If you are creating an Author page too, this will also be part of the preview provided. Review this closely and let the team know if there needs to be changes, or if the content is ready to be pushed live.
   4. **The live link will be sent to you**. At this point the content is live and social media (optional) has also been submitted. Congratulations, you are done!
-
----
-
-| Previous Step | Next Step |
-| ------------- | --------- |
-| **[Editing content](Contribution,-Editing-Content-(GitHub-and-Google-Docs-Method))** | |

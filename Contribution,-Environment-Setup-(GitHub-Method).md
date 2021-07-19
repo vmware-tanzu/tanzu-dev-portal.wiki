@@ -98,9 +98,3 @@ This process will walk you through setting up your local environment to start wr
      ```bash
      code content/guides/topic-name/guide-name.md
      ```
-
----
-
-| Previous Step | Next Step |
-| ------------- | --------- |
-| **[Prewriting / Ideation](Contribution,-Prewriting-Ideation-(GitHub-Method))** | **[Drafting Content](Contribution,-Drafting-Content-(GitHub-Method))** |

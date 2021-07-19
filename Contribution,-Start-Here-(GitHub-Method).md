@@ -5,7 +5,7 @@ This guide is meant to walk you throught the process of contributing content to 
 
 ## Table of Contents - Contribute via GitHub and Pull Requests
 
-* [Prewriting / Ideation](Contribution,-Prewriting-Ideation-(GitHub/Google-Docs-Method))
+* [Prewriting / Ideation](Contribution,-Prewriting-Ideation-(GitHub-and-Google-Docs-Method))
   * Is my content a good fit for the Tanzu Developer Center?
   * I want to create content for the Tanzu Developer Center, but I **don’t** know what to write.
   * I want to create content for the Tanzu Developer Center, and I **do** know what to write.

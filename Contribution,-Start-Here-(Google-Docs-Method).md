@@ -22,8 +22,8 @@ This guide is meant to walk you through the process of contributing content to t
   * My content needs to be reviewed prior to submission
 
 * [Contributing Content](Contribution,-Committing-Content-(Google-Docs-Method))
-  * I need a checklist to ensure my content is ready, prior to opening a pull request
-  * I need to commit and push my code back to my branch, and open a pull request
+  * I need a checklist to ensure my content is ready to submit to the Tanzu Developer Center
+  * I need to submit my content to be published on the Tanzu Developer Center
 
 * [Content Next Steps](Contribution,-Next-Steps)
   * I want to amplify my content via social media (**VMware Employees Only**)

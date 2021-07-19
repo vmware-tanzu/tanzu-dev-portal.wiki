@@ -21,5 +21,6 @@ The Tanzu Developer Center has two primary methods for contributing content. The
 * [Reference: Front Matter Tags - Guides](Front-Matter-Tags-for-Guides)
 * [Reference: Front Matter Tags - Blogs](Front-Matter-Tags-for-Blogs)
 * [Reference: Front Matter Tags - Videos](Front-Matter-Tags-for-Videos)
+* Reference: Tanzu Developer Center Style Guide (TODO)
 * [Reference: Troubleshooting](Reference,-Troubleshooting)
 

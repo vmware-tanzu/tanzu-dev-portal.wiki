@@ -3,9 +3,9 @@
 After your content piece has been [drafted](gh3-drafting-content.md), [edited](gh4-editing-content.md), and [tested locally](gh5-testing-content.md), it's time to commit your content and open a pull request back to the Tanzu Developer Center GitHub repository. 
 
 
-## I need a checklist to ensure my content is ready, prior to opening a pull request
+## I need a checklist to ensure my content is ready to submit to the Tanzu Developer Center
 
-We have a reference page for that. See [Reference: Contributing Checklist (GitHub Method)](Reference,-Contributing-Checklist-(Google-Docs-Method))
+We have a reference page for that. See [Reference: Contributing Checklist (Google Docs Method)](Reference,-Contributing-Checklist-(Google-Docs-Method))
 
 
 ## I need to submit my content to be published on the Tanzu Developer Center

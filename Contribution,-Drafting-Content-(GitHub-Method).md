@@ -15,7 +15,7 @@ These processes will walk you through writing your content in markdown, and fill
 
 5. **Content should typically be written in second person (the "you" voice)**. Guides should be written as a 1:1 interaction. Therefore "you/your" is preferred to "we/our" or "me/my".
 
-6. **Make sure to include all text with your images**. This is primarily for accessibility reasons. See the [Reference page for images](Reference,-Shortcodes) for more information).
+6. **Make sure to include alt text with your images**. This is primarily for accessibility reasons. See the [Reference page for images](Reference,-Shortcodes) for more information).
 
 7.  **For dates in the future**. You can set the front matter date in the future if you want the content to be visible on a specific date. However this will have implications for previewing the content locally (see [testing content for more information on this](gh5-testing-content.md). 
 

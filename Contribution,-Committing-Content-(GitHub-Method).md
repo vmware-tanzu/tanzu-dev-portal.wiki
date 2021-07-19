@@ -24,9 +24,3 @@ We have a reference page for that. See [Reference: Contributing Checklist (GitHu
    3. **A team review** - Once all tests are passed, someone from the team will review your pull request and files changed to ensure everything looks okay. Once the review is complete, the reviewer will either merge your content into the `main` branch where it will be published, or provide additional comments or questions in the PR conversation. 
 
 4. **Review your published content**. Upon being merged, within a few minutes the site will rebuild, and your content will be live. Review it again just to make sure it looks as you expect.
-
----
-
-| Previous Step | Next Step |
-| ------------- | --------- |
-| **[Editing content](Contribution,-Editing-Content-(GitHub-and-Google-Docs-Method))** | **[Creating an Author page](Contribution,-Creating-Author-Page-(GitHub-Method))** (If you have not yet done it)(**TODO**)|

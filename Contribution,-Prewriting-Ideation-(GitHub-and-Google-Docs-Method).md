@@ -37,9 +37,3 @@ Follow these processes if you need assistance prior to creating content. Example
 1. **Check the [content guidelines](https://docs.google.com/document/u/1/d/1sEjhd0pUID_K4m7928MwNfO8JEPsQ2YxQYI7de1RKRI/edit) (VMware Employees Only)**. Check here to ensure your idea is a good fit for the Tanzu Developer Center.
 2. **Check with team at [#tanzu-developer-center](https://vmware.slack.com/archives/C011DRHHDTL) (VMware Employees Only)**. If you still have questions about your topic idea, check in with the team.
 3. **Add your topic to the [content backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7)**. Once you are reasonably sure that your topic is a fit for the Tanzu Developer Center, add it to the content backlog. Add you content idea as an issue in the GitHub repository, then add it to the backlog with the `content` label. 
-
----
-
-| Previous Step | Next Step |
-| ------------- | --------- |
-| **[Start Here](Contribution,-Start-Here)** | **[Getting set up](Contribution,-Environment-Setup-(GitHub-Method))** |

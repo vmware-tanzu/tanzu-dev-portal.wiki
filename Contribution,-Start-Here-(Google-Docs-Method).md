@@ -1,4 +1,4 @@
-This guide is meant to walk you throught the process of contributing content to the Tanzu Developer Portal via writing a Google Doc (or other document formats as necessary). This includes everything from ideation to review to eventual publishing.
+This guide is meant to walk you through the process of contributing content to the Tanzu Developer Portal via writing a Google Doc (or other document formats as necessary). This includes everything from ideation to review to eventual publishing.
 
 **NOTE**: Some of these processes are for VMware employees only. Such processes will be noted.
 

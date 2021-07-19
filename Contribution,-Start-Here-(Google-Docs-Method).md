@@ -11,7 +11,6 @@ This guide is meant to walk you through the process of contributing content to t
   * I want to create content for the Tanzu Developer Center, and I **do** know what to write.
   * I have an idea for content to write, but I am not going to write it.
 
-
 * [Setting Up You Environment to Create Content](Contribution,-Environment-Setup-(Google-Docs-Method))
   * I need to set up my local environment with the necessary tools to create and test content locally
 
@@ -22,10 +21,7 @@ This guide is meant to walk you through the process of contributing content to t
 * [Editing Content](Contribution,-Editing-Content-(GitHub-and-Google-Docs-Method))
   * My content needs to be reviewed prior to submission
 
-* [Testing Content Locally](Contribution,-Testing-Content-(GitHub-Method))
-  * I need to run tests locally, prior to submitting
-
-* [Committing Content to be Published](Contribution,-Committing-Content-(GitHub-Method))
+* [Contributing Content](Contribution,-Committing-Content-(Google-Docs-Method))
   * I need a checklist to ensure my content is ready, prior to opening a pull request
   * I need to commit and push my code back to my branch, and open a pull request
 

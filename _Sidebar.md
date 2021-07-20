@@ -1,4 +1,4 @@
-[Home](https://github.com/vmware-tanzu/tanzu-dev-portal/wiki)
+[Wiki Homepage](https://github.com/vmware-tanzu/tanzu-dev-portal/wiki)
 
 # GitHub Method
 

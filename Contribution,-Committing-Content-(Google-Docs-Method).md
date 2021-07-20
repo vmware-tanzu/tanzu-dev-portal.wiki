@@ -5,7 +5,7 @@ After your content piece has been [drafted](gh3-drafting-content.md), [edited](g
 
 ## I need a checklist to ensure my content is ready to submit to the Tanzu Developer Center
 
-We have a reference page for that. See [Reference: Contributing Checklist (Google Docs Method)](Reference,-Contributing-Checklist-(Google-Docs-Method))
+We have a reference page for that. See the [Contributing Checklist (Google Docs Method)](Reference,-Contributing-Checklist-(Google-Docs-Method))
 
 
 ## I need to submit my content to be published on the Tanzu Developer Center

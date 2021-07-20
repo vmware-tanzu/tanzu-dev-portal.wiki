@@ -15,12 +15,12 @@ The Tanzu Developer Center has two primary methods for contributing content. The
 
 ## References
 
+* [Reference: Tanzu Developer Center Style Guide](Reference,-Style-Guide)
 * [Reference: Content Types - Guides, Blogs, Videos, Workshops, Outcomes, and Practices](Reference,-Content-Types)
 * [Reference: Hugo Taxonomies - Topics, Tags, Patterns, and Featured Content](Reference,-Hugo-Taxonomies)
 * [Reference: Shortcodes - Adding images, videos, tweets, and callouts](Reference,-Shortcodes)
 * [Reference: Front Matter Tags - Guides](Front-Matter-Tags-for-Guides)
 * [Reference: Front Matter Tags - Blogs](Front-Matter-Tags-for-Blogs)
 * [Reference: Front Matter Tags - Videos](Front-Matter-Tags-for-Videos)
-* Reference: Tanzu Developer Center Style Guide (TODO)
 * [Reference: Troubleshooting](Reference,-Troubleshooting)
 

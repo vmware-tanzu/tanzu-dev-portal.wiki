@@ -19,4 +19,5 @@ Use this checklist to ensure your contribution process is complete.
 13. [ ] I have link to any social media sites I want to promote ready to go
 14. [ ] I have a list of my technical skill I want to promote ready to go
 
-**Congratulations! You are done!** 
+
+**Congratulations! You are done!** Go ahead and fill out the [Google Contribution Form](https://docs.google.com/forms/d/e/1FAIpQLSdjRXYGqInhyyQoid1TgZMU5s5sHI1yCXLarNmpEMxoFlzebw/viewform)

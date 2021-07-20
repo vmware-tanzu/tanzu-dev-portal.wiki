@@ -3,7 +3,7 @@ Use this page if you are having issues building the site, previewing, or submitt
 
 ## Errors building the site
 
-* If you do not have the extended version installed, you will get an error similar to this when you run `make preview`:
+* If you do not have the extended version of `hugo` installed, you will get an error similar to this when you run `make preview`:
 
      ```
      hugo server -b http://localhost:1313/developer

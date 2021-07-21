@@ -2,7 +2,7 @@ Welcome to the tanzu-dev-portal wiki!
 
 ## Contribution Guide
 
-The Tanzu Developer Center has two primary methods for contributing content. The **GitHub Method** is the primary path and available to anyone who wants to contribute. The **Google Docs** method is available for VMware Employees who may not be as familiar with GitHub and how to make contributions to open source. Finally, the **Content Review Process** used by the Tanzu Developer Center Team is provided.
+The Tanzu Developer Center has two primary methods for contributing content. The **GitHub Method** is the primary path and available to anyone who wants to contribute. The **Google Docs** method is available for those who may not be as familiar with markdown or GitHub and how to make contributions to open source. Finally, the **Content Review Process** used by the Tanzu Developer Center Team is provided.
 
 
 ### GitHub Method

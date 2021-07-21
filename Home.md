@@ -4,13 +4,25 @@ Welcome to the tanzu-dev-portal wiki!
 
 The Tanzu Developer Center has two primary methods for contributing content. The **GitHub Method** is the primary path and available to anyone who wants to contribute. The **Google Docs** method is available for VMware Employees who may not be as familiar with GitHub and how to make contributions to open source. Finally, the **Content Review Process** used by the Tanzu Developer Center Team is provided.
 
+
+### GitHub Method
+The preferred method for contributing content to the Tanzu Developer Center is via GitHub by opening a pull request. The following is a comprehensive guide for submitting content, from ideation to committing to promotion. A checklist is also provided to ensure all author steps have been completed. 
+
 * [Contribution Guide: GitHub Method - Start Here](Contribution,-Start-Here-(GitHub-Method))
   * [Reference: Content Contribution Checklist (GitHub Method)](Reference,-Contributing-Checklist-(GitHub-Method))
+
+
+### Google Docs Method
+While the GitHub Method is preferred, we understand that not every contributor is comfortable with this method. While the Tanzu Developer Center team is always available to walk new contributors through this process, we also offer this method so contributors can simply use WYSIWYG editors to create and submit content. Care will be taken by the Tanzu Developer Center team to ensure openness and transparency during this process. 
 
 * [Contribution Guide: Google Docs Method - Start Here](Contribution,-Start-Here-(Google-Docs-Method))
   * [Reference: Content Contribution Checklist (Google Docs Method)](Reference,-Contributing-Checklist-(Google-Docs-Method))
 
+### Review Process
+In the spirit of openness, the following is the review process which the Tanzu Developer Center uses once content has been submitted through either submission process. 
+
 * [Tanzu Developer Center Content Review Process Checklist](Review,-Start-Here)
+
 
 ## References
 

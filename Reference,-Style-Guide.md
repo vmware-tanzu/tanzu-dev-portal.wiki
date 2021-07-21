@@ -2,6 +2,8 @@
 
 This style guide contains style conventions on how to write and format content for articles, blogs, guides, and videos for publishing on the Tanzu Developer Center. It is written exclusively for contributors who want to create content for the [Tanzu Developer Center](https://tanzu.vmware.com/developer/). 
 
+This style guide is meant to extend the formal [VMware Style Guide](https://www.vmware.com/content/dam/brand/photography-only/guidelines/writing-and-naming/editorial-style-guide/marketing-editorial-style-guide.pdf). For items not discussed explicitly in this guide, refer to that one. 
+
 For specific information on how to prepare content for publishing on the Tanzu Developer Center, refer to the following topics in this style guide.
 
 * See [Headings](#headings) for information on how to use headings.

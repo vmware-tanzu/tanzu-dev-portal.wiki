@@ -10,8 +10,7 @@ The Tanzu Developer Center has two primary methods for contributing content. The
 * [Contribution Guide: Google Docs Method - Start Here](Contribution,-Start-Here-(Google-Docs-Method))
   * [Reference: Content Contribution Checklist (Google Docs Method)](Reference,-Contributing-Checklist-(Google-Docs-Method))
 
-* [Tanzu Developer Center Content Review Process - Start Here](Review,-Start-Here)
-  * Reference: Content Review Process Checklist (TODO)
+* [Tanzu Developer Center Content Review Process Checklist](Review,-Start-Here)
 
 ## References
 

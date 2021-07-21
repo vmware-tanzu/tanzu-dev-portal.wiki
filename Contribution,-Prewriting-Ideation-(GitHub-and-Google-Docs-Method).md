@@ -16,6 +16,13 @@ Follow these processes if you need assistance prior to creating content. Example
      * Discusses a technology that requires the reader to buy a license or speak to a sales rep.
      * Refers to infrastructure ops such as vSphere, VSAN, and NSX.
 
+3. **For "Versus" content**:
+     * This is content that describes the difference between two similar technologies (i.e. containers vs. virtual machines).
+     * This content tends to be popular with readers, however caution should be exercised.
+     * Do not write content in such a way that Technology A is the obvious superior choice "versus" Technology B. This is particularly important when representing technologies in which VMware has a significant presence.
+     * Do represent the use cases in which Technology A may be a good fit "versus" use cases for Technology B.
+     * Do show how Technology A and Technology B could work together in certain use cases.
+
 
 ## I want to create content for the Tanzu Developer Center, but I **don’t** know what to write.
 

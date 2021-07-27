@@ -3,7 +3,7 @@ This guide is meant to walk you through the process of contributing content to t
 **NOTE**: Some of these processes are for VMware employees only. Such processes will be noted.
 
 
-## Table of Contents - Contribute via GitHub and Pull Requests
+## Table of Contents - Contribute via Google Docs Method
 
 * [Prewriting / Ideation](Contribution,-Prewriting-Ideation-(GitHub-and-Google-Docs-Method))
   * Is my content a good fit for the Tanzu Developer Center?

@@ -23,14 +23,15 @@ Follow these processes if you need assistance prior to creating content. Example
      * Do represent the use cases in which Technology A may be a good fit "versus" use cases for Technology B.
      * Do show how Technology A and Technology B could work together in certain use cases.
 
-
 ## I want to create content for the Tanzu Developer Center, but I **don’t** know what to write.
 
-1. **Check the [content backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7)**. This is a GitHub kanban board where we track our content backlog, and content creation status. Use filters for “Content” + other technology options to discover topics of interest. **NOTE**: Options for content topics are not limited to what is on this board, nor do you have to stick exactly to these topics. They are there to give contributors ideas for content needs.
+1. **Check the [content request backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7)** and the **[learning path backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/6)**. These are GitHub kanban boards where we track our content backlogs and content creation status. Use filters for “Content” + other labels to discover topics of interest. 
+
+   **NOTE**: While the topics on those boards are our currently known content needs, options for content topics are not limited to what is on these boards. Your ideas are welcomed! Take a look at the [New issue templates](https://github.com/vmware-tanzu/tanzu-dev-portal/issues/new/choose) for a few types of content to contribute.
 
 1. **Explore specific technology areas on the [Tanzu Developer Center website](https://tanzu.vmware.com/developer/)**. If the topic you are researching is missing set context such as a “What is?” or “Getting Started”, you just found a great opportunity to contribute introductory content to the Dev Center, before moving on to creating more advanced topics. 
 
-1. **Check with team in the `#tanzu-developer-center` Slack channel (VMware Employees Only)**. Regardless if you pick an option from the content backlog, or have your own idea, it is a good idea to check-in with the Tanzu Developer Center team to ensure the idea is likely to be accepted.
+1. **Check with team in the `#tanzu-developer-center` Slack channel (VMware Employees Only)**. Regardless if you pick an option from the backlogs, or have your own idea, it is a good idea to check-in with the Tanzu Developer Center team to ensure the idea is likely to be accepted.
 
 
 ## I want to create content for the Tanzu Developer Center, and I **do** know what to write.
@@ -42,5 +43,7 @@ Follow these processes if you need assistance prior to creating content. Example
 ## I have an idea for content to write, but I am not going to write it.
 
 1. **Check the [content guidelines](https://docs.google.com/document/u/1/d/1sEjhd0pUID_K4m7928MwNfO8JEPsQ2YxQYI7de1RKRI/edit) (VMware Employees Only)**. Check here to ensure your idea is a good fit for the Tanzu Developer Center.
+
 1. **Check with team in the `#tanzu-developer-center` Slack channel (VMware Employees Only)**. If you still have questions about your topic idea, check in with the team.
-1. **Add your topic to the [content backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7)**. Once you are reasonably sure that your topic is a fit for the Tanzu Developer Center, add it to the content backlog. Add you content idea as an issue in the GitHub repository, then add it to the backlog with the `content` label. 
+
+1. **Add your topic request by creating a [new Issue](https://github.com/vmware-tanzu/tanzu-dev-portal/issues/new/choose)**. Once we are reasonably sure that your topic is a fit for the Tanzu Developer Center, we will add it to the [content request backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7).

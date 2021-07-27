@@ -23,18 +23,20 @@ Follow these processes if you need assistance prior to creating content. Example
      * Do represent the use cases in which Technology A may be a good fit "versus" use cases for Technology B.
      * Do show how Technology A and Technology B could work together in certain use cases.
 
-## I want to create content for the Tanzu Developer Center, but I **don’t** know what to write.
+## I want to create content for the Tanzu Developer Center, but I _don’t_ know what to write.
 
 1. **Check the [content request backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7)** and the **[learning path backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/6)**. These are GitHub kanban boards where we track our content backlogs and content creation status. Use filters for “Content” + other labels to discover topics of interest. 
 
    **NOTE**: While the topics on those boards are our currently known content needs, options for content topics are not limited to what is on these boards. Your ideas are welcomed! Take a look at the [New issue templates](https://github.com/vmware-tanzu/tanzu-dev-portal/issues/new/choose) for a few types of content to contribute.
 
-1. **Explore specific technology areas on the [Tanzu Developer Center website](https://tanzu.vmware.com/developer/)**. If the topic you are researching is missing set context such as a “What is?” or “Getting Started”, you just found a great opportunity to contribute introductory content to the Dev Center, before moving on to creating more advanced topics. 
+1. **Explore specific technology areas on the [Tanzu Developer Center website](https://tanzu.vmware.com/developer/)**. If the topic you are researching is missing set context such as a “What is?” or “Getting Started”, you just found a great opportunity to contribute introductory content to the Dev Center, before moving on to creating more advanced topics.
+
+1. **Publish something you use and find valuable**. Is there a proven workshop, practice, method, or technique you or your team uses that would be valuable for you, your customers, your partners, or the software world in general? Is the content related to this topic "trapped" inside docs, decks, or similar? Such content can almost always be edited and made appropriate for publication. 
 
 1. **Check with team in the `#tanzu-developer-center` Slack channel (VMware Employees Only)**. Regardless if you pick an option from the backlogs, or have your own idea, it is a good idea to check-in with the Tanzu Developer Center team to ensure the idea is likely to be accepted.
 
 
-## I want to create content for the Tanzu Developer Center, and I **do** know what to write.
+## I want to create content for the Tanzu Developer Center, and I _do_ know what to write.
 
 1. **Review the [Tanzu Developer Center website](https://tanzu.vmware.com/developer/)**. Take some time to check out all [guides](https://tanzu.vmware.com/developer/guides/), [blogs](https://tanzu.vmware.com/developer/blog/), [videos](https://tanzu.vmware.com/developer/videos/) and [workshops](https://tanzu.vmware.com/developer/workshops/) about your topic on the Tanzu Developer Center. You’ll want to ensure the content you contribute is new and distinct to the Dev Center.
  

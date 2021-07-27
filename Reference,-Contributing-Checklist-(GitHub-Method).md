@@ -1,7 +1,7 @@
 Use this checklist to ensure your contribution process is complete.
 
 1. [ ] I have added a card to the [GitHub Content Backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7) and/or moved it to the proper column. (See [Content Prewriting and Ideation](Contribution,-Prewriting-Ideation-(GitHub-and-Google-Docs-Method))
-2. [ ] I have kept the Tanzu Developer Center Team in the loop via [Slack](https://vmware.slack.com/archives/C011DRHHDTL) or email.
+2. [ ] I have kept the Tanzu Developer Center Team in the loop in the `#tanzu-developer-center` Slack channel (VMware Employees Only) or email.
 3. [ ] My content is drafted in accordance with existing style guides and best practices. See [Drafting Content](Contribution,-Drafting-Content-(GitHub-Method)) 
 4. [ ] The front matter (metadata) is filled out completely (e.g. description, topics, tags, author, etc - as appropriate for the content type). See [Drafting Content](Contribution,-Drafting-Content-(GitHub-Method))
 5. [ ] My content has been reviewed by my team for technical accuracy. See [Editing Content](Contribution,-Editing-Content-(GitHub-and-Google-Docs-Method))

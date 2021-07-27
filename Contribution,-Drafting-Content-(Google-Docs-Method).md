@@ -11,7 +11,7 @@ These processes will walk you through some tips for writing your content. But ba
 
 3. **Make sure to include alt text with your images**. This is primarily for accessibility reasons. See the [Reference page for images](Reference,-Shortcodes) for more information).
 
-4. **Check in regularly with the team at [#tanzu-developer-center](https://vmware.slack.com/archives/C011DRHHDTL)**. Ask any questions you may have. Get feedback on your content. Or just confirm your current status. 
+4. **Check in regularly with the team in the `#tanzu-developer-center` Slack channel (VMware employees only)**. Ask any questions you may have. Get feedback on your content. Or just confirm your current status. 
 
 5. **Outline and write or build content as normal**. With these tips, you are ready to draft your content. Good luck!
 

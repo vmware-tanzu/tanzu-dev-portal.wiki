@@ -19,7 +19,7 @@ These processes will walk you through writing your content in markdown, and fill
 
 7.  **For dates in the future**. You can set the front matter date in the future if you want the content to be visible on a specific date. However this will have implications for previewing the content locally (see [testing content for more information on this](gh5-testing-content.md). 
 
-8. **Check in regularly with the team at [#tanzu-developer-center](https://vmware.slack.com/archives/C011DRHHDTL)**. Ask any questions you may have. Get feedback on your content. Or just confirm your current status. 
+8. **Check in regularly with the team in the `#tanzu-developer-center` Slack channel (VMware Employees Only)**. Ask any questions you may have. Get feedback on your content. Or just confirm your current status. 
 
 9. **Outline and write or build content as normal**. With these tips, you are ready to draft your content. Good luck!
 

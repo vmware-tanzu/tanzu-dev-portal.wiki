@@ -5,7 +5,7 @@ These processes will walk you through some tips for writing your content. But ba
 
 ## I would like some tips on drafting Guides, Blogs, and other written content
 
-1. Utilize the [VMware style guide](https://www.vmware.com/content/dam/brand/photography-only/guidelines/writing-and-naming/editorial-style-guide/marketing-editorial-style-guide.pdf) (**VMware employees only**) and the [TDC style guide](https://docs.google.com/document/d/1XsGW4hqRaPgSo7Ihh0-C8e6VjDbkVlWL7G6GgVK1SeQ/edit) (**VMware employees only**). These will help with how to format things like lists, how to format in-line code, code blocks, proper names, etc. And this will make editing easier in later steps.
+1. Utilize the [VMware style guide](https://www.vmware.com/content/dam/brand/photography-only/guidelines/writing-and-naming/editorial-style-guide/marketing-editorial-style-guide.pdf) (**VMware employees only**) and the [TDC style guide](Reference,-Style-Guide) (**VMware employees only**). These will help with how to format things like lists, how to format in-line code, code blocks, proper names, etc. And this will make editing easier in later steps.
 
 2. **Content should typically be written in second person (the "you" voice)**. Guides should be written as a 1:1 interaction. Therefore "you/your" is preferred to "we/our" or "me/my".
 

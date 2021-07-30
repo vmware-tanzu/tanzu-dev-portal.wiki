@@ -24,5 +24,6 @@ This guide is meant to walk you through the process of contributing content to t
 
 * [Contributing Content](Contribution,-Committing-Content-(Google-Docs-Method))
   * I need a checklist to ensure my content is ready to submit to the Tanzu Developer Center
-  * I need to submit my content to be published on the Tanzu Developer Center
+  * I need to submit my Blog, Guide, Workshop, or similar to be published on the Tanzu Developer Center
+  * I need to submit my Tanzu Practice 
 

@@ -18,7 +18,7 @@
 
 1. [Start Here](Contribution,-Start-Here-(Google-Docs-Method))
 2. [Prewriting / Ideation](Contribution,-Prewriting-Ideation-(GitHub-and-Google-Docs-Method))
-3. [Setting Up You Environment to Create Content](Contribution,-Environment-Setup-(Google-Docs-Method))
+3. [Tools you need](Contribution,-Environment-Setup-(Google-Docs-Method)) (_hint: it's Google Docs_)
 4. [Drafting Content](Contribution,-Drafting-Content-(Google-Docs-Method))
 5. [Editing Content](Contribution,-Editing-Content-(GitHub-and-Google-Docs-Method))
 6. [Contributing Content](Contribution,-Committing-Content-(Google-Docs-Method))

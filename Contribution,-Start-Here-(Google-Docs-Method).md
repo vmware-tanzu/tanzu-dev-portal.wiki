@@ -7,15 +7,16 @@ This guide is meant to walk you through the process of contributing content to t
 
 * [Prewriting / Ideation](Contribution,-Prewriting-Ideation-(GitHub-and-Google-Docs-Method))
   * Is my content a good fit for the Tanzu Developer Center?
-  * I want to create content for the Tanzu Developer Center, but I **don’t** know what to write.
-  * I want to create content for the Tanzu Developer Center, and I **do** know what to write.
-  * I have an idea for content to write, but I am not going to write it.
+  * I want to create content for the Tanzu Developer Center, but I *don’t* know what to write.
+  * I want to create content for the Tanzu Developer Center, and I *do* know what to write.
+  * I have an idea for content but I don't have time to write it.
 
-* [Setting Up You Environment to Create Content](Contribution,-Environment-Setup-(Google-Docs-Method))
+* [Tools you need](Contribution,-Environment-Setup-(Google-Docs-Method)) (hint: it's _Google Docs_)
   * I need to get set up to create content locally
 
 * [Drafting Content](Contribution,-Drafting-Content-(Google-Docs-Method))
   * I would like some tips on drafting Guides, Blogs, and other written content
+  * I'm contributing a Tanzu Practice
   * I would like some tips on building Videos
 
 * [Editing Content](Contribution,-Editing-Content-(GitHub-and-Google-Docs-Method))

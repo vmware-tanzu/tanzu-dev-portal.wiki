@@ -14,7 +14,7 @@ Follow these processes if you need assistance prior to creating content. Example
      * Contains duplicate or similar content already published in the Dev Center.
      * Discusses a technology that requires the reader to buy a license or speak to a sales rep.
      * Refers to infrastructure ops such as vSphere, VSAN, and NSX.
-     * Discusses company-specific topics or policies such as specific customers, reporting structures, or services billing.
+     * Discusses company-specific topics or policies such as specific customers, reporting structures, or billing.
 
 1. **For "Versus" content**:
      * This is content that describes the difference between two similar technologies (i.e. containers vs. virtual machines).

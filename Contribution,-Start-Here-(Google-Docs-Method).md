@@ -11,7 +11,7 @@ This guide is meant to walk you through the process of contributing content to t
   * I want to create content for the Tanzu Developer Center, and I *do* know what to write.
   * I have an idea for content but I don't have time to write it.
 
-* [Tools you need](Contribution,-Environment-Setup-(Google-Docs-Method)) (hint: it's _Google Docs_)
+* [Tools you need](Tools-you-need-(Google-Docs-Method)) (hint: it's _Google Docs_)
   * I need to get set up to create content locally
 
 * [Drafting Content](Contribution,-Drafting-Content-(Google-Docs-Method))

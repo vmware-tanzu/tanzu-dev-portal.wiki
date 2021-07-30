@@ -12,7 +12,7 @@ This guide is meant to walk you through the process of contributing content to t
   * I have an idea for content but I don't have time to write it.
 
 * [Tools you need](Tools-you-need-(Google-Docs-Method)) (hint: it's _Google Docs_)
-  * I need to get set up to create content locally
+  * I need to write my content and collaborate with others
 
 * [Drafting Content](Contribution,-Drafting-Content-(Google-Docs-Method))
   * I would like some tips on drafting Guides, Blogs, and other written content

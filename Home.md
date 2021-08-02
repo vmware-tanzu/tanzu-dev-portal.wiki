@@ -1,4 +1,4 @@
-Welcome to the tanzu-dev-portal wiki!
+Welcome to the Tanzu Developer Center wiki!
 
 ## Contribution Guide
 

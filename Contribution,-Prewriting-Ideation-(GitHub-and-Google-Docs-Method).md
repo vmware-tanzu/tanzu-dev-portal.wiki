@@ -49,7 +49,7 @@ Follow these processes if you need assistance prior to creating content. Example
 
 ## I have an idea for content but I don't have time to write it.
 
-1. **Check the [above section](https://github.com/vmware-tanzu/tanzu-dev-portal/wiki/Contribution,-Prewriting-Ideation-(GitHub-and-Google-Docs-Method)#is-my-content-a-good-fit-for-the-tanzu-developer-center) to ensure your idea is a good fit for the Tanzu Developer Center.
+1. **Check the [above section](https://github.com/vmware-tanzu/tanzu-dev-portal/wiki/Contribution,-Prewriting-Ideation-(GitHub-and-Google-Docs-Method)#is-my-content-a-good-fit-for-the-tanzu-developer-center)**. Ensure your idea is a good fit for the Tanzu Developer Center.
 
 1. **Check with team in the `#tanzu-developer-center` Slack channel (VMware Employees Only)**. If you still have questions about your topic idea, check in with the team.
 

@@ -1,4 +1,4 @@
-Guides and Blog posts can add a Frequently Asked Questions (FAQ) section to the bottom of content. Possible use cases for this could include a quiz-style section (i.e. "What Did You Learn?") or a handy way so section off a Call to Action (CTA) (i.e. How do I learn more about A, B, C?").
+Guides and Blog posts can add a Frequently Asked Questions (FAQ) section to the bottom of content. Possible use cases for this could include a quiz-style section (i.e. "What Did You Learn?") or a handy way so section off a Call to Action (CTA) (i.e. How do I learn more about A, B, C?"). Also handy for driving SEO for posts.
 
 This is done with optional front matter tags. Below is an example from an ArgoCD guide. See [here](https://tanzu.vmware.com/developer/guides/ci-cd/argocd-gs/) for what it looks like rendered (scroll to the bottom).
 

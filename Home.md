@@ -33,5 +33,6 @@ In the spirit of openness, the following is the review process which the Tanzu D
 * [Reference: Front Matter Tags - Guides](Front-Matter-Tags-for-Guides)
 * [Reference: Front Matter Tags - Blogs](Front-Matter-Tags-for-Blogs)
 * [Reference: Front Matter Tags - Videos](Front-Matter-Tags-for-Videos)
+* [Reference: Front Matter Tags - FAQs](Front-Matter-Tags-for-FAQs)
 * [Reference: Troubleshooting](Reference,-Troubleshooting)
 

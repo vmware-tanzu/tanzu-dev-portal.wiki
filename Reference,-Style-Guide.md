@@ -28,6 +28,7 @@ A good heading also:
 * Does not include ampersands (&).
 * Does not include abbreviated words.
 * Is followed by a topic and not another heading. Avoid adding two headings in a row without text in between.
+* Goes in order of heading levels. Avoid jumping heading levels (i.e. jumping from H2 headings (`##`) to H4 (`####`)
 
 
 ## Heading Levels

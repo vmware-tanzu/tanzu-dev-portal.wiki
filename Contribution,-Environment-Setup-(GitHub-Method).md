@@ -1,4 +1,4 @@
-# TDC Contribution Guide - Setting Up You Environment to Create Content
+# TDC Contribution Guide - Setting Up Your Environment to Create Content
 
 This process will walk you through setting up your local environment to start writing content for the Tanzu Developer Center. This will also walk you through creating a starter template for each content type. 
 

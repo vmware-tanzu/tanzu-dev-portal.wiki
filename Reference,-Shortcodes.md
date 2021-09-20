@@ -2,16 +2,21 @@ Since the Tanzu Dev Center is built with Hugo, all [standard Markdown](https://w
 
 ## Images
 
-Store your "standard" images under the `static/images` directory, in a subdirectory for your content. For example, if you’re writing a `guide` for the `Spring` topic called `Building Spring Apps`, you would store your images under `static/images/guides/spring/building-spring-apps/image-1.png`.
+**NOTE: This section was recently changed on 9/20/2021 to reflect changes to how images are stored. Images are now stored alongside your post as opposed to in the `/static/images` directory.**
 
-You can also add a white border around your image by adding them to a `diagrams` subdirectory in that same location. Using the above example, any image added to `static/images/guides/spring/building-spring-apps/diagrams/` will receive a border. 
+If your post includes images, your post will need to be submitted as a directory. For example, for a post called `my-post.md`, if you are including images, your content will need to be in the structure `content/guides/spring/my-post/index.md`.
 
-The same goes for screenshots. To add a screenshot to your content, using the above example again, you would place the images in `static/images/guides/spring/building-spring-apps/screenshots/`
+Within this directory, create another directory called `images`. This is where you will add your images.
+
+
+You can also add a white border around your image by adding them to a `diagrams` subdirectory in that same location. Using the above example, any image added to `images/diagrams/` will receive a border. 
+
+The same goes for screenshots. To add a screenshot to your content, using the above example again, you would place the images in `images/screenshots/`
 
 To add these images to your blog or guide, use the following shortcode example in your markdown file:
 
 ```
-![Alt Text](images/guides/spring/building-spring-apps/image-1.png)
+![Alt Text](images/image-1.png)
 ```
 
 ## YouTube Videos

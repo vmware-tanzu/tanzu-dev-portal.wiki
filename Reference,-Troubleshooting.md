@@ -29,3 +29,10 @@ Use this page if you are having issues building the site, previewing, or submitt
      like this
      ```"
      ```
+
+## Authentication errors opening the pull request
+* Errors such as the following are likely due to trying to open a pull request when working on a branch directly on the `tanzu-dev-portal` repository. Instead, you probably need to fork the repo into your own GitHub account, make changes, then open the pull request to the `tanzu-dev-portal` repository from there.
+    ```
+    remote: Permission to vmware-tanzu/tanzu-dev-portal.git denied to <user>.
+    fatal: unable to access 'https://github.com/vmware-tanzu/tanzu-dev-portal.git/': The requested URL returned error: 403
+    ```

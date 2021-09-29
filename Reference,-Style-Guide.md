@@ -40,6 +40,11 @@ There are four heading levels that you can use when creating content for the Tan
 * Heading 3 (`###`): A third-level heading that is a subsection of Heading 2. Use it to define other topics related to the topic in Heading 2. 
 * Heading 4 (`####`): A fourth-level heading that is a subsection of Heading 3.Use it to define other topics related to the topic in Heading 3. 
 
+## Heading Capitalization
+
+* Headings should be "sentence case". This means capitalization should follow standard sentence structure of the first letter of the first word being capital, with all other words being lower case. Exception for proper nouns, etc. 
+* Headings should not include an ending punctuation generally, especially periods (.). Exception for excavation points and question marks in instances where the heading is closer to a complete sentence, as opposed to one to three words. 
+
 See the Headings section of the [Marketing Editorial Style Guide](https://www.vmware.com/content/dam/brand/photography-only/guidelines/writing-and-naming/editorial-style-guide/marketing-editorial-style-guide.pdf) for additional information on how to style headings. See also [this](https://www.markdownguide.org/basic-syntax/) markdown reference.
 
 | Rule | Example |

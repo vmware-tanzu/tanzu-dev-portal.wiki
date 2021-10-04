@@ -8,7 +8,7 @@ Follow these processes if you need assistance prior to creating content. Example
      * Introduces new and distinct content not yet published to the Dev Center.
      * Discusses a technology that is free, a freemium, a free trial, or open source. SaaS options can also be an option.
      * Is technical, educational, and preferably actionable.
-     * Is relevant to software developer teams. For example, Agile team practices, cloud native, product design and development, or app platform config.
+     * Is relevant to software developer teams. For example: team practices, cloud native, product management and design, or app platform config.
 
 1. **Your content might NOT be a good fit if it**:
      * Contains duplicate or similar content already published in the Dev Center.
@@ -25,9 +25,14 @@ Follow these processes if you need assistance prior to creating content. Example
 
 ## I want to create content for the Tanzu Developer Center, but I _don’t_ know what to write.
 
--  **Check the [content request backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7)** and the **[learning path backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/6)**. These are GitHub kanban boards where we track our content backlogs and content creation status. Use filters for “Content” + other labels to discover topics of interest. 
+-  **Check the [content request backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/7)** and the **[learning path backlog](https://github.com/vmware-tanzu/tanzu-dev-portal/projects/6)**. These are GitHub Kanban boards where we track our content backlogs and progress. Use filters and labels to discover topics of interest. **"To Do"** items are usually available to be started.
+   
+   Did you find something there to work on? Great! 
+     - Add a comment to the issue stating that you'd like to work on it
+     - Contact the original author(s) of issue and any attached resources for more context if applicable
+     - Let us know in the `#tanzu-developer-center` Slack channel (VMware Employees Only)
 
-   **NOTE**: While the topics on those boards are our currently known content needs, topics are not limited to what is on these boards. Your ideas are welcomed! Take a look at the [New issue templates](https://github.com/vmware-tanzu/tanzu-dev-portal/issues/new/choose) for a few types of content to contribute.
+   **NOTE**: While the topics on those boards are our currently known content needs, topics are not limited to what is on these boards. Your ideas are welcomed! See "Add your topic request" below.
 
 -  **Explore specific technology areas on the [Tanzu Developer Center website](https://tanzu.vmware.com/developer/)**. If the topic you are researching is missing set context such as a “What is?” or “Getting Started”, you just found a great opportunity to contribute introductory content to the Dev Center, before moving on to creating more advanced topics.
 

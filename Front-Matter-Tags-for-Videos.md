@@ -5,7 +5,7 @@ The document to include videos on the Dev Center is **_only_ front matter**. Man
 ```yaml
 title: # (required) (string) (default: "") The title of the video. Displays automatically at the top of the page. For optimal SEO, the title should be 50 characters, or less.
 description: # (required) (string) (default: "") A description of the video. For optimal SEO, it is recommended that the description be 150 characters, or less.
-date: 
+date: # (required) (string) (default: doc created date) The publish date of the blog post. If this date is in the future, the blog post won't appear on the Dev Center until that date is reached.
 level1: # (required) (string) (default: "") The top-level topic the post should be organized under. 
 level2: # (required) (string) (default: "") The second-level topic the post should be organized under. 
 tags: # (required) (string array) (default "") One or more tags to attach to the video. Useful for both search results and grouping similar content.
@@ -18,6 +18,7 @@ youtube_id: # (required) (string) (default: "") The ID of the YouTube video. For
 ```yaml
 title: A demo of AppliKation
 description: AppliKation brings Kubernetes-native applications to Kubernetes. Intrigued? Watch and find out more!
+date: '2021-09-14'
 level1: Deploying Modern Applications
 level2: Packaging and Publishing
 tags: 

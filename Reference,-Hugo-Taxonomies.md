@@ -123,7 +123,12 @@ level2: Access and Security
 
 ## Tags
 
-Tags may appear in a `tags` section of the front matter. Usually tags refer to a specific technology within a topic such as `Spring Boot` within `Spring`. 'tags' are free form at this point and can be anything. They are not surfaced directly at this point and mostly aid in search.
+Tags appear in the `tags` section of the front matter. Usually tags refer to a specific technology or technology area. 'tags' are free form at this point and can be anything. They are not surfaced directly at this point and mostly aid in search. That said, there are some guidelines:
+* **Tags should be capitalized** -- Tags should start with a capital letter, and if multi-word, each major word should also be capitalized (title case).
+* **Tags should still be pretty general** -- In most cases, tags should not refer to a very particular tool or product. Instead, at this point, and in most cases, tags should remain pretty "top-level". For example: a piece on VMware Tanzu Build Service could include tags `VMware`, `Tanzu`, and `Tanzu Build Service`. Since we don't have a lot of content to organize for `Tanzu Build Service`, it is probably okay to just use `Tanzu` for the tag. 
+
+### Some example tags
+`API`, `Security`, `Java`, `Docker`, `knative`, `Microservices`, `Python`, `.NET`, `Tanzu`, `Automation`, `Ingress`, `Event Streaming`, `Containers`, `Observability`, `Reactive`, `Serverless`, etc
 
 ## Team
 

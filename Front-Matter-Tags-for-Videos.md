@@ -5,11 +5,12 @@ The document to include videos on the Dev Center is **_only_ front matter**. Man
 ```yaml
 title: # (required) (string) (default: "") The title of the video. Displays automatically at the top of the page. For optimal SEO, the title should be 50 characters, or less.
 description: # (required) (string) (default: "") A description of the video. For optimal SEO, it is recommended that the description be 150 characters, or less.
+date: 
 level1: # (required) (string) (default: "") The top-level topic the post should be organized under. 
 level2: # (required) (string) (default: "") The second-level topic the post should be organized under. 
 tags: # (required) (string array) (default "") One or more tags to attach to the video. Useful for both search results and grouping similar content.
 team: # (required) (string array) (default "") A list of authors/presenters by name. Author names are displayed under the title, and links to a Bio page if one exists with a matching name.
-youtube_id: (required) (string) (default: "") The ID of the YouTube video. For example, if the link to the video is https://www.youtube.com/watch?v=9HsWsoDd1fM, then the ID is “9HsWsoDd1fM”.
+youtube_id: # (required) (string) (default: "") The ID of the YouTube video. For example, if the link to the video is https://www.youtube.com/watch?v=9HsWsoDd1fM, then the ID is “9HsWsoDd1fM”.
 ```
 
 ## Example with example content

@@ -1,20 +1,125 @@
 Hugo defines [Taxonomies](https://gohugo.io/content-management/taxonomies/) that may be used in the front matter of Markdown documents. This site uses the following taxonomies:
 
-## Topics
+## Level 1 and Level 2 Topics
 
-Topics should always be included in the `topics` section of the front matter, must be one of the following options and must appear exactly as follows:
+Topics should always be included in front matter for all content. Topics are divided into two levels. These levels are the primary method for how the site navigation for content is built. These levels must be one of the following options and must appear exactly as follows:
 
-- Agile
-- CI-CD
-- Containers
-- Event Streaming
-- Kubernetes
-- Messaging and Integration
-- Microservices
-- Python
-- Reactive
-- Serverless
-- Spring
+### Modern Applications
+#### Modern Application Basics
+
+```
+level1: Modern App Basics
+level2: Modern Development Concepts
+```
+```
+level1: Modern App Basics
+level2: DevOps Practices
+```
+```
+level1: Modern App Basics
+level2: Kubernetes Platform
+```
+
+#### Modernizing Legacy Applications
+
+```
+level1: Modernizing Legacy Applications
+level2: Deconstruction
+```
+```
+level1: Modernizing Legacy Applications
+level2: Packaging, Operating, and Outside Enhancements
+```
+
+#### Agile Transformation and Practices
+
+```
+level1: Agile Transformation and Practices
+level2: Agile Development
+```
+```
+level1: Agile Transformation and Practices
+level2: Team Tips
+```
+
+### Application Development
+#### Building Modern Applications
+
+```
+level1: Building Modern Applications
+level2: Microservice Patterns
+```
+```
+level1: Building Modern Applications
+level2: Frameworks and Languages
+```
+```
+level1: Building Modern Applications
+level2: Modern Development Practices
+```
+```
+level1: Building Modern Applications
+level2: Services
+```
+
+#### Deploying Modern Applications
+
+```
+level1: Deploying Modern Applications
+level2: Packaging and Publishing
+```
+```
+level1: Deploying Modern Applications
+level2: CI/CD, Release Pipelines
+```
+
+#### Managing and Operating Applications
+
+```
+level1: Managing and Operating Applications
+level2: Metrics, Tracing, and Monitoring
+```
+```
+level1: Managing and Operating Applications
+level2: Preparing and Deploying Kubernetes Workloads
+```
+
+### Kubernetes Platform
+#### Building a Kubernetes Runtime
+
+```
+level1: Building a Kubernetes Runtime
+level2: Application Platform on Kubernetes
+```
+```
+level1: Building a Kubernetes Runtime
+level2: Building Your Kubernetes Platform
+```
+
+#### Managing and Operating Kubernetes
+
+```
+level1: Managing and Operating Kubernetes
+level2: Monitoring and Observing Kubernetes
+```
+```
+level1: Managing and Operating Kubernetes
+level2: Kubernetes Architecture
+```
+```
+level1: Managing and Operating Kubernetes
+level2: Preparing and Deploying Kubernetes Workloads
+```
+
+#### Securing Kubernetes
+```
+level1: Securing Kubernetes
+level2: Backup and Restore
+```
+```
+level1: Securing Kubernetes
+level2: Access and Security
+```
 
 ## Tags
 

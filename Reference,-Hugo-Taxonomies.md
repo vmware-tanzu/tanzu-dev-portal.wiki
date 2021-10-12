@@ -85,14 +85,14 @@ level2: Preparing and Deploying Kubernetes Workloads
 ```
 
 ### Kubernetes Platform
-#### Building a Kubernetes Runtime
+#### Building Kubernetes Runtime
 
 ```
-level1: Building a Kubernetes Runtime
+level1: Building Kubernetes Runtime
 level2: Application Platform on Kubernetes
 ```
 ```
-level1: Building a Kubernetes Runtime
+level1: Building Kubernetes Runtime
 level2: Building Your Kubernetes Platform
 ```
 

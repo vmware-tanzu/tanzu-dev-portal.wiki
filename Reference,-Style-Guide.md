@@ -4,6 +4,8 @@ This style guide contains style conventions on how to write and format content f
 
 This style guide is meant to extend the formal [VMware Style Guide](https://www.vmware.com/content/dam/brand/photography-only/guidelines/writing-and-naming/editorial-style-guide/marketing-editorial-style-guide.pdf). For items not discussed explicitly in this guide, refer to that one. 
 
+Also, if you are mentioning VMware Tanzu at all in your post, please refer to the [VMware Tanzu Branding Guidelines Document](https://onevmw-my.sharepoint.com/:b:/g/personal/gcolleen_vmware_com/ERq23mW2R2BFumH7m2vArz8BAtUf1ew4Z3_4pL-QhMk-zg?e=ibeOdf).
+
 For specific information on how to prepare content for publishing on the Tanzu Developer Center, refer to the following topics in this style guide.
 
 * See [Headings](#headings) for information on how to use headings.

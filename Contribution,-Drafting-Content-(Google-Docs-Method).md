@@ -17,7 +17,7 @@ These processes will walk you through some tips for writing your content. But ba
 
 
 ## I am contributing a [Tanzu Practice](https://tanzu.vmware.com/developer/practices/)
-1. Great news! We have a [Google Docs template for Tanzu Practices](https://docs.google.com/document/d/1ys0JUDF1VPXwcD65dSe3VZBr5MCl9FFSJWPYXeQLMC8/) (**VMware Employees Only**) you can use for this. Just follow the instructions and fill in the blanks.
+1. Great news! We have a detailed [Tanzu Labs Contribution Guide](https://github.com/vmware-tanzu/tanzu-dev-portal/wiki/Tanzu-Labs-Practices-Contribution-Guide) and a [Google Docs template for Tanzu Practices](https://docs.google.com/document/d/1ys0JUDF1VPXwcD65dSe3VZBr5MCl9FFSJWPYXeQLMC8/) (**VMware Employees Only**) you can use for this. Just follow the instructions and fill in the blanks.
 
 1. Follow the rest of the guidelines outlined above in section ***I would like some tips on drafting Guides, Blogs, and other written content***
 

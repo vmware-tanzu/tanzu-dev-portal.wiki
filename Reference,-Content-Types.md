@@ -46,5 +46,4 @@ This page details the different content types posted on the Tanzu Developer Cent
 ## Agile Practice (**VMware Employees Only**)
 
 * Practices are typically written by the VMware Tanzu Labs team (**VMware Employees**), and are typically around the practices that Tanzu Labs facilitates. 
-* If you are interested in creating a Practices post, you should look at their contribution process [here](https://confluence.eng.vmware.com/display/VPL/Contributing+to+the+Tanzu+Practices), and engage with that team in the `#tanzu-developer-center` Slack channel (VMware Employees Only).
-* Once your draft is ready, you can come back to the review process in the Developer Center contribution guide.
+* If you are interested in creating a Practices post, review the [Tanzu Practices Contrition Guide](https://github.com/vmware-tanzu/tanzu-dev-portal/wiki/Tanzu-Labs-Practices-Contribution-Guide) for detailed instructions and engage with that team in the `#tanzu-developer-center` Slack channel (VMware Employees Only).

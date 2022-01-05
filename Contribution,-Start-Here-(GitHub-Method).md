@@ -11,13 +11,6 @@ This guide is meant to walk you throught the process of contributing content to 
   * I want to create content for the Tanzu Developer Center, and I **do** know what to write.
   * I have an idea for content to write, but I am not going to write it.
 
-
-* [Setting Up You Environment to Create Content](Contribution,-Environment-Setup-(GitHub-Method))
-  * I need to set up my local environment with the necessary tools to create and test content
-  * I **AM** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
-  * I **AM NOT** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
-  * I need to create a content starter template, and I'm not sure which one
-
 * [Drafting Content](Contribution,-Drafting-Content-(GitHub-Method))
   * I would like some tips on drafting Guides, Blogs, and other written content
   * I would like some tips on building Videos
@@ -27,9 +20,6 @@ This guide is meant to walk you throught the process of contributing content to 
 * [Editing Content](Contribution,-Editing-Content-(GitHub-and-Google-Docs-Method))
   * My content needs to be reviewed prior to submission
 
-* [Testing Content Locally](Contribution,-Testing-Content-(GitHub-Method))
-  * I need to run tests locally, prior to submitting
-
 * [Committing Content to be Published](Contribution,-Committing-Content-(GitHub-Method))
   * I need a checklist to ensure my content is ready, prior to opening a pull request
   * I need to commit and push my code back to my branch, and open a pull request
@@ -37,3 +27,12 @@ This guide is meant to walk you throught the process of contributing content to 
 * [Content Next Steps](Contribution,-Next-Steps)
   * I want to amplify my content via social media (**VMware Employees Only**)
   * This is my first time contributing to the Tanzu Developer Center, so I need to create an Author page
+
+* ***Optional:*** [Setting Up You Environment to Create Content](Contribution,-Environment-Setup-(GitHub-Method)) 
+  * I need to set up my local environment with the necessary tools to create and test content
+  * I **AM** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
+  * I **AM NOT** on the Tanzu Developer Center team with admin rights to the GitHub repository, and I need to clone the repository locally
+  * I need to create a content starter template, and I'm not sure which one
+
+* ***Optional:*** [Testing Content Locally](Contribution,-Testing-Content-(GitHub-Method))
+  * I need to run tests locally, prior to submitting

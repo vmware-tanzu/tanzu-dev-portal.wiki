@@ -10,6 +10,8 @@ We have a reference page for that. See [Reference: Contributing Checklist (GitHu
 
 ## I need to commit and push my code back to my branch, and open a pull request
 
+1. If you have not already, [Fork the TDC repository](https://docs.github.com/en/get-started/quickstart/fork-a-repo) or [set up your local environment for editing](https://github.com/vmware-tanzu/tanzu-dev-portal/wiki/Contribution,-Environment-Setup-(GitHub-Method)#i-am-on-the-tanzu-developer-center-team-with-admin-rights-to-the-github-repository-and-i-need-to-clone-the-repository-locally)
+
 1. **`add`, `commit`, and `push` your content to your branch**. If you are following this guide, it is assumed you know how to do this part. 
 
 2. **Open the pull request**. Again, if you are following this guide, it is assumed you know how to do this part.

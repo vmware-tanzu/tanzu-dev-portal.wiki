@@ -1,6 +1,10 @@
 [Wiki Homepage](https://github.com/vmware-tanzu/tanzu-dev-portal/wiki)
 
-# GitHub Method
+# Quick References
+- [Content **Contribution** Checklist](Reference,-Contributing-Checklist-(GitHub-Method))
+- [Content **Reviewer** Checklist](Review,-Start-Here)
+
+# Contributing: GitHub Method
 
 1. [Start Here](Contribution,-Start-Here-(GitHub-Method))
 2. [Prewriting / Ideation](Contribution,-Prewriting-Ideation-(GitHub-and-Google-Docs-Method))
@@ -11,21 +15,10 @@
 7. [Committing Content to be Published](Contribution,-Committing-Content-(GitHub-Method))
 8. [Content Next Steps](Contribution,-Next-Steps)
 
-**[Content Contribution Checklist](Reference,-Contributing-Checklist-(GitHub-Method))**
-
-
-# Google Docs Method
-
+# Contributing: Google Docs Method
 1. [Start Here](Contribution,-Start-Here-(Google-Docs-Method))
 2. [Prewriting / Ideation](Contribution,-Prewriting-Ideation-(GitHub-and-Google-Docs-Method))
 3. [Tools you need](Contribution,-Environment-Setup-(Google-Docs-Method)) (_hint: it's Google Docs_)
 4. [Drafting Content](Contribution,-Drafting-Content-(Google-Docs-Method))
 5. [Editing Content](Contribution,-Editing-Content-(GitHub-and-Google-Docs-Method))
 6. [Contributing Content](Contribution,-Committing-Content-(Google-Docs-Method))
-
-**[Content Contribution Checklist](Reference,-Contributing-Checklist-(Google-Docs-Method))**
-
-
-# Reviewer Process
-
-* [Reviewer Checklist](Review,-Start-Here)

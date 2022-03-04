@@ -42,3 +42,27 @@ To add a callout to your content, sue the following shortcode:
 ```
 {{% callout %}} CALLOUT TEXT HERE {{% /callout %}}
 ```
+
+## Tabs
+
+Add tabs to your blog or guide. Good for when you are writing a guide and including commands for multiple operating systems.
+
+```
+{{< tabpane >}}
+{{< tab header="MacOS" >}}
+
+MacOS specific commands here.
+
+{{< /tab >}}
+{{< tab header="Linux" >}}
+
+Linux specific commands here.
+
+{{< /tab >}}
+{{< tab header="Windows Powershell" >}}
+
+Windows Powershell specific commands here.
+
+{{< /tab >}}
+{{< /tabpane >}}
+```

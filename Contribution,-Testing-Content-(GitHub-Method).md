@@ -1,6 +1,6 @@
 # TDC Contribution Guide - Running Content Submission Tests Locally
 
-Once your content is submitted via a pull request, a set of automated tests will be run. To simplify this testing, and speed fixes, most of these tests can be run locally. Most of this section requires that you have gone through the [environment set up](gh2-env-setup.md) process already. 
+Once your content is submitted via a pull request, a set of automated tests will be run. To simplify this testing, and speed fixes, most of these tests can be run locally. Most of this section requires that you have gone through the [environment set up](https://github.com/vmware-tanzu/tanzu-dev-portal/wiki/Contribution,-Environment-Setup-(GitHub-Method)) process already. 
 
 
 ## I need to run tests locally, prior to submitting

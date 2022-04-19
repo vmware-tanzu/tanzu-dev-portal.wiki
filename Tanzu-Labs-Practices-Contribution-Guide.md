@@ -1,6 +1,5 @@
-## Getting Started
-- Please review the other sections of the [Contribution Guide](https://github.com/vmware-tanzu/tanzu-dev-portal/wiki)
-- Ready to start writing? Please use this [Tanzu Practice Template](https://docs.google.com/document/d/1ys0JUDF1VPXwcD65dSe3VZBr5MCl9FFSJWPYXeQLMC8)
+## I just want to start writing!
+Great! Please use this [Tanzu Practice Template](https://docs.google.com/document/d/1ys0JUDF1VPXwcD65dSe3VZBr5MCl9FFSJWPYXeQLMC8)
 
 ## Where should I Publish This Tanzu Practice?
 It depends!
